@@ -4,7 +4,7 @@ data:extend({
 -- __________________________________________Furniture__________________________________________
   {
     type = "recipe",
-    name = "bed1x2",
+    name = "furnitoriobed1x2",
     energy_required = 6,
     category = "furniture",
     enabled = false,  -- Unlock via technology
@@ -17,7 +17,7 @@ data:extend({
   },
 {
     type = "recipe",
-    name = "bed2x2",
+    name = "furnitoriobed2x2",
     energy_required = 8,
     category = "furniture",
     enabled = false,  -- Unlock via technology
@@ -30,7 +30,7 @@ data:extend({
   },
 {
     type = "recipe",
-    name = "bookshelf",
+    name = "furnitoriobookshelf",
     energy_required = 6,
     category = "furniture",
     enabled = false,  -- Unlock via technology
@@ -43,7 +43,7 @@ data:extend({
   },
 {
     type = "recipe",
-    name = "woodchair",
+    name = "furnitoriowoodchair",
     energy_required = 3,
     category = "furniture",
     enabled = false,  -- Unlock via technology
@@ -57,7 +57,7 @@ data:extend({
 
 {
     type = "recipe",
-    name = "woodtable2x3",
+    name = "furnitoriowoodtable2x3",
     energy_required = 5,
     category = "furniture",
     enabled = false,  -- Unlock via technology
@@ -70,7 +70,7 @@ data:extend({
   },
 {
     type = "recipe",
-    name = "pooltable2x3",
+    name = "furnitoriopooltable2x3",
     energy_required = 5,
     category = "furniture",
     enabled = false,  -- Unlock via technology
@@ -85,7 +85,7 @@ data:extend({
   },
 {
     type = "recipe",
-    name = "woodtable2x2",
+    name = "furnitoriowoodtable2x2",
     energy_required = 4,
     category = "furniture",
     enabled = false,  -- Unlock via technology
@@ -98,7 +98,7 @@ data:extend({
   },
 {
     type = "recipe",
-    name = "woodtable1x1",
+    name = "furnitoriowoodtable1x1",
     energy_required = 3,
     category = "furniture",
     enabled = false,  -- Unlock via technology
@@ -111,7 +111,7 @@ data:extend({
   },
 {
     type = "recipe",
-    name = "pallet",
+    name = "furnitoriopallet",
     energy_required = 4,
     category = "furniture",
     enabled = false,  -- Unlock via technology
@@ -124,7 +124,7 @@ data:extend({
   },
 {
     type = "recipe",
-    name = "palletbarrels",
+    name = "furnitoriopalletbarrels",
     energy_required = 2,
     category = "furniture",
     enabled = false,  -- Unlock via technology
@@ -139,7 +139,7 @@ data:extend({
 
 {
     type = "recipe",
-    name = "firehydrant",
+    name = "furnitoriofirehydrant",
     energy_required = 8,
     category = "furniture",
     enabled = false,  -- Unlock via technology
@@ -152,7 +152,7 @@ data:extend({
   },
 {
     type = "recipe",
-    name = "trafficcone",
+    name = "furnitoriotrafficcone",
     energy_required = 8,
     category = "furniture",
     enabled = false,  -- Unlock via technology
@@ -165,7 +165,7 @@ data:extend({
   },
 {
     type = "recipe",
-    name = "computerdesk1x2",
+    name = "furnitoriocomputerdesk1x2",
     energy_required = 8,
     category = "furniture",
     enabled = false,  -- Unlock via technology
@@ -180,7 +180,7 @@ data:extend({
   },
 {
     type = "recipe",
-    name = "workdesk",
+    name = "furnitorioworkdesk",
     energy_required = 8,
     category = "furniture",
     enabled = false,  -- Unlock via technology
@@ -191,10 +191,22 @@ data:extend({
       {type = "item", name = "workdesk", amount = 1},
     },
   },
-
 {
     type = "recipe",
-    name = "wooddecoratedcabinet1x2",
+    name = "furnitorioeasel",
+    energy_required = 2,
+    category = "furniture",
+    enabled = false,  -- Unlock via technology
+    ingredients = {
+      {type = "item", name = "wood", amount = 3},
+    },
+    results = {
+      {type = "item", name = "easel", amount = 1},
+    },
+  },
+{
+    type = "recipe",
+    name = "furnitoriowooddecoratedcabinet1x2",
     energy_required = 8,
     category = "furniture",
     enabled = false,  -- Unlock via technology
@@ -207,7 +219,7 @@ data:extend({
   },
 {
     type = "recipe",
-    name = "recordplayer",
+    name = "furnitoriorecordplayer",
     energy_required = 8,
     category = "furniture",
     enabled = false,  -- Unlock via technology
@@ -223,7 +235,7 @@ data:extend({
   },
 {
     type = "recipe",
-    name = "desktop3dprinter",
+    name = "furnitoriodesktop3dprinter",
     energy_required = 8,
     category = "furniture",
     enabled = false,  -- Unlock via technology
@@ -240,7 +252,7 @@ data:extend({
 
 {
     type = "recipe",
-    name = "computerdesk1x3",
+    name = "furnitoriocomputerdesk1x3",
     energy_required = 8,
     category = "furniture",
     enabled = false,  -- Unlock via technology
@@ -256,7 +268,7 @@ data:extend({
 
 {
     type = "recipe",
-    name = "kitchenfridge",
+    name = "furnitoriokitchenfridge",
     energy_required = 8,
     category = "furniture",
     enabled = false,  -- Unlock via technology
@@ -270,7 +282,7 @@ data:extend({
   },
 {
     type = "recipe",
-    name = "kitchenstove",
+    name = "furnitoriokitchenstove",
     energy_required = 8,
     category = "furniture",
     enabled = false,  -- Unlock via technology
@@ -285,7 +297,7 @@ data:extend({
   },
 {
     type = "recipe",
-    name = "kitchenoven",
+    name = "furnitoriokitchenoven",
     energy_required = 8,
     category = "furniture",
     enabled = false,  -- Unlock via technology
@@ -301,7 +313,7 @@ data:extend({
 
 {
     type = "recipe",
-    name = "sofa1x1",
+    name = "furnitoriosofa1x1",
     energy_required = 4,
     category = "furniture",
     enabled = false,  -- Unlock via technology
@@ -315,7 +327,7 @@ data:extend({
   },
 {
     type = "recipe",
-    name = "sofa1x2",
+    name = "furnitoriosofa1x2",
     energy_required = 6,
     category = "furniture",
     enabled = false,  -- Unlock via technology
@@ -330,7 +342,7 @@ data:extend({
 
 {
     type = "recipe",
-    name = "kitchencounter",
+    name = "furnitoriokitchencounter",
     energy_required = 6,
     category = "furniture",
     enabled = false,  -- Unlock via technology
@@ -343,7 +355,7 @@ data:extend({
   },
 {
     type = "recipe",
-    name = "kitchencounterdrying",
+    name = "furnitoriokitchencounterdrying",
     energy_required = 6,
     category = "furniture",
     enabled = false,  -- Unlock via technology
@@ -358,7 +370,7 @@ data:extend({
 
 {
     type = "recipe",
-    name = "kitchencountersinkdirty",
+    name = "furnitoriokitchencountersinkdirty",
     energy_required = 6,
     category = "furniture",
     enabled = false,  -- Unlock via technology
@@ -374,7 +386,7 @@ data:extend({
 
 {
     type = "recipe",
-    name = "kitchencountersink",
+    name = "furnitoriokitchencountersink",
     energy_required = 6,
     category = "furniture",
     enabled = false,  -- Unlock via technology
@@ -389,7 +401,7 @@ data:extend({
   },
 {
     type = "recipe",
-    name = "crushbarrier",
+    name = "furnitoriocrushbarrier",
     energy_required = 2,
     category = "furniture",
     enabled = false,  -- Unlock via technology
@@ -403,7 +415,7 @@ data:extend({
   },
 {
     type = "recipe",
-    name = "kitchensink",
+    name = "furnitoriokitchensink",
     energy_required = 6,
     category = "furniture",
     enabled = false,  -- Unlock via technology
@@ -418,7 +430,7 @@ data:extend({
 
 {
     type = "recipe",
-    name = "fireextinguisher",
+    name = "furnitoriofireextinguisher",
     energy_required = 6,
     category = "furniture",
     enabled = false,  -- Unlock via technology
@@ -432,7 +444,7 @@ data:extend({
   },
 {
     type = "recipe",
-    name = "poolcues",
+    name = "furnitoriopoolcues",
     energy_required = 6,
     category = "furniture",
     enabled = false,  -- Unlock via technology
@@ -447,7 +459,7 @@ data:extend({
 
 {
     type = "recipe",
-    name = "officechair",
+    name = "furnitorioofficechair",
     energy_required = 3,
     category = "furniture",
     enabled = false,  -- Unlock via technology
@@ -458,5 +470,21 @@ data:extend({
       {type = "item", name = "officechair", amount = 1},
     },
   },
+{
+    type = "recipe",
+    name = "furnitoriofloorbot",
+    energy_required = 3,
+    category = "furniture",
+    enabled = false,  -- Unlock via technology
+    ingredients = {
+      {type = "item", name = "engine-unit", amount = 2},
+      {type = "item", name = "iron-plate", amount = 2},
+      {type = "item", name = "electronic-circuit", amount = 2},
+    },
+    results = {
+      {type = "item", name = "floorbot", amount = 1},
+    },
+  },
+
 
 })
