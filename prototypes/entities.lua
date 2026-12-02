@@ -107,6 +107,60 @@ data:extend({
   },
   render_layer = "object",
 },
+-- Define the bookshelf entity
+{
+  type = "assembling-machine",
+  name = "bookshelf",
+  icon = "__Furnitorio__/graphics/bookshelf/icon.png",
+  icon_size = 128,
+  icon_scale = .5,
+  flags = {"placeable-neutral", "placeable-player", "player-creation"},
+  minable = {mining_time = 0.1, result = "bookshelf"},
+  max_health = 200,
+  corpse = "small-remnants",
+  dying_explosion = "medium-explosion",
+  resistances = {{type = "fire", percent = 50}},
+  collision_box = {{-0.35, -0.4}, {0.35, 0.4}},
+  selection_box = {{-0.35, -0.4}, {0.35, 0.4}},
+  energy_source = {
+    type = "void",
+    emissions_per_minute = { pollution = 0 },
+  },
+  energy_usage = "10kW",
+  crafting_speed = 1,
+  crafting_categories = {"dummy-category"},
+  ingredient_count = 1,
+  graphics_set = {
+    animation = make_4way_animation_from_spritesheet(
+    {
+      layers = {
+        {
+          filename = "__Furnitorio__/graphics/bookshelf/spritesheet.png",
+          priority = "extra-high",
+          width = 100,
+          height = 100,
+          direction_count = 4,
+          shift = {0, -.4},
+          frame_count = 1,
+          scale = 0.5,
+        },
+     -- Shadow layer
+        {
+          filename = "__Furnitorio__/graphics/bookshelf/shadowspritesheet.png",
+          priority = "high",
+          width = 100,
+          height = 100,
+          direction_count = 4,
+          shift = {.5, -.35},
+          draw_as_shadow = true,
+          scale = 0.5,
+        },
+      },
+    }),
+  },
+  render_layer = "object",
+},
+
 -- Define the computerdesk1x2 entity
 {
   type = "assembling-machine",
@@ -385,8 +439,8 @@ data:extend({
   corpse = "small-remnants",
   dying_explosion = "medium-explosion",
   resistances = {{type = "fire", percent = 50}},
-  collision_box = {{-0.8, -0.7}, {0.8, 0.7}},
-  selection_box = {{-0.8, -0.7}, {0.8, 0.7}},
+  collision_box = {{-0.4, -0.7}, {0.4, 0.7}},
+  selection_box = {{-0.4, -0.7}, {0.4, 0.7}},
   energy_source = {
     type = "void",
     emissions_per_minute = { pollution = 0 },
@@ -530,6 +584,215 @@ data:extend({
   },
   render_layer = "object",
 },
+-- Define the woodchair entity
+{
+  type = "assembling-machine",
+  name = "woodchair",
+  icon = "__Furnitorio__/graphics/woodchair/icon.png",
+  icon_size = 128,
+  icon_scale = .5,
+  flags = {"placeable-neutral", "placeable-player", "player-creation"},
+  minable = {mining_time = 0.1, result = "woodchair"},
+  max_health = 200,
+  corpse = "small-remnants",
+  dying_explosion = "medium-explosion",
+  resistances = {{type = "fire", percent = 50}},
+  collision_box = {{-0.1, -0.4}, {0.3, 0.4}},
+  selection_box = {{-0.1, -0.4}, {0.3, 0.4}},
+  energy_source = {
+    type = "void",
+    emissions_per_minute = { pollution = 0 },
+  },
+  energy_usage = "10kW",
+  crafting_speed = 1,
+  crafting_categories = {"dummy-category"},
+  ingredient_count = 1,
+  graphics_set = {
+    animation = make_4way_animation_from_spritesheet(
+    {
+      layers = {
+        {
+          filename = "__Furnitorio__/graphics/woodchair/spritesheet.png",
+          priority = "extra-high",
+          width = 64,
+          height = 64,
+          direction_count = 4,
+          frame_count = 1,
+          scale = 0.5,
+        },
+     -- Shadow layer
+        {
+          filename = "__Furnitorio__/graphics/woodchair/shadowspritesheet.png",
+          priority = "high",
+          width = 64,
+          height = 64,
+          direction_count = 4,
+          shift = {.3, 0},
+          draw_as_shadow = true,
+          scale = 0.5,
+        },
+      },
+    }),
+  },
+  render_layer = "object",
+},
+-- Define the woodtable2x3 entity
+{
+  type = "assembling-machine",
+  name = "woodtable2x3",
+  icon = "__Furnitorio__/graphics/woodtable2x3/icon.png",
+  icon_size = 128,
+  icon_scale = .5,
+  flags = {"placeable-neutral", "placeable-player", "player-creation"},
+  minable = {mining_time = 0.1, result = "woodtable2x3"},
+  max_health = 200,
+  corpse = "small-remnants",
+  dying_explosion = "medium-explosion",
+  resistances = {{type = "fire", percent = 50}},
+  collision_box = {{-0.8, -1.2}, {0.8, 1.2}},
+  selection_box = {{-0.8, -1.2}, {0.8, 1.2}},
+  energy_source = {
+    type = "void",
+    emissions_per_minute = { pollution = 0 },
+  },
+  energy_usage = "10kW",
+  crafting_speed = 1,
+  crafting_categories = {"dummy-category"},
+  ingredient_count = 1,
+  graphics_set = {
+    animation = make_4way_animation_from_spritesheet(
+    {
+      layers = {
+        {
+          filename = "__Furnitorio__/graphics/woodtable2x3/spritesheet.png",
+          priority = "extra-high",
+          width = 192,
+          height = 192,
+          direction_count = 4,
+          frame_count = 1,
+          scale = 0.5,
+        },
+     -- Shadow layer
+        {
+          filename = "__Furnitorio__/graphics/woodtable2x3/shadowspritesheet.png",
+          priority = "high",
+          width = 192,
+          height = 192,
+          direction_count = 4,
+          shift = {.3, 0},
+          draw_as_shadow = true,
+          scale = 0.5,
+        },
+      },
+    }),
+  },
+  render_layer = "object",
+},
+-- Define the woodtable2x2 entity
+{
+  type = "assembling-machine",
+  name = "woodtable2x2",
+  icon = "__Furnitorio__/graphics/woodtable2x2/icon.png",
+  icon_size = 128,
+  icon_scale = .5,
+  flags = {"placeable-neutral", "placeable-player", "player-creation"},
+  minable = {mining_time = 0.1, result = "woodtable2x2"},
+  max_health = 200,
+  corpse = "small-remnants",
+  dying_explosion = "medium-explosion",
+  resistances = {{type = "fire", percent = 50}},
+  collision_box = {{-0.8, -0.8}, {0.8, 0.8}},
+  selection_box = {{-0.8, -0.8}, {0.8, 0.8}},
+  energy_source = {
+    type = "void",
+    emissions_per_minute = { pollution = 0 },
+  },
+  energy_usage = "10kW",
+  crafting_speed = 1,
+  crafting_categories = {"dummy-category"},
+  ingredient_count = 1,
+  graphics_set = {
+    animation = make_4way_animation_from_spritesheet(
+    {
+      layers = {
+        {
+          filename = "__Furnitorio__/graphics/woodtable2x2/spritesheet.png",
+          priority = "extra-high",
+          width = 128,
+          height = 128,
+          direction_count = 4,
+          frame_count = 1,
+          scale = 0.5,
+        },
+     -- Shadow layer
+        {
+          filename = "__Furnitorio__/graphics/woodtable2x2/shadowspritesheet.png",
+          priority = "high",
+          width = 128,
+          height = 128,
+          direction_count = 4,
+          shift = {.3, 0},
+          draw_as_shadow = true,
+          scale = 0.5,
+        },
+      },
+    }),
+  },
+  render_layer = "object",
+},
+-- Define the woodtable1x1 entity
+{
+  type = "assembling-machine",
+  name = "woodtable1x1",
+  icon = "__Furnitorio__/graphics/woodtable1x1/icon.png",
+  icon_size = 128,
+  icon_scale = .5,
+  flags = {"placeable-neutral", "placeable-player", "player-creation"},
+  minable = {mining_time = 0.1, result = "woodtable1x1"},
+  max_health = 200,
+  corpse = "small-remnants",
+  dying_explosion = "medium-explosion",
+  resistances = {{type = "fire", percent = 50}},
+  collision_box = {{-0.4, -0.4}, {0.4, 0.4}},
+  selection_box = {{-0.4, -0.4}, {0.4, 0.4}},
+  energy_source = {
+    type = "void",
+    emissions_per_minute = { pollution = 0 },
+  },
+  energy_usage = "10kW",
+  crafting_speed = 1,
+  crafting_categories = {"dummy-category"},
+  ingredient_count = 1,
+  graphics_set = {
+    animation = make_4way_animation_from_spritesheet(
+    {
+      layers = {
+        {
+          filename = "__Furnitorio__/graphics/woodtable1x1/spritesheet.png",
+          priority = "extra-high",
+          width = 64,
+          height = 64,
+          direction_count = 4,
+          frame_count = 1,
+          scale = 0.5,
+        },
+     -- Shadow layer
+        {
+          filename = "__Furnitorio__/graphics/woodtable1x1/shadowspritesheet.png",
+          priority = "high",
+          width = 64,
+          height = 64,
+          direction_count = 4,
+          shift = {.3, 0},
+          draw_as_shadow = true,
+          scale = 0.5,
+        },
+      },
+    }),
+  },
+  render_layer = "object",
+},
+
 -- Define the sofa1x2 entity
 {
   type = "assembling-machine",
@@ -793,6 +1056,59 @@ data:extend({
   },
   render_layer = "object",
 },
+-- Define the kitchencounterdrying entity
+{
+  type = "assembling-machine",
+  name = "kitchencounterdrying",
+  icon = "__Furnitorio__/graphics/kitchencounterdrying/icon.png",
+  icon_size = 128,
+  icon_scale = .5,
+  flags = {"placeable-neutral", "placeable-player", "player-creation"},
+  minable = {mining_time = 0.1, result = "kitchencounterdrying"},
+  max_health = 200,
+  corpse = "small-remnants",
+  dying_explosion = "medium-explosion",
+  resistances = {{type = "fire", percent = 50}},
+  collision_box = {{-0.35, -0.4}, {0.35, 0.4}},
+  selection_box = {{-0.35, -0.4}, {0.35, 0.4}},
+  energy_source = {
+    type = "void",
+    emissions_per_minute = { pollution = 0 },
+  },
+  energy_usage = "10kW",
+  crafting_speed = 1,
+  crafting_categories = {"dummy-category"},
+  ingredient_count = 1,
+  graphics_set = {
+    animation = make_4way_animation_from_spritesheet(
+    {
+      layers = {
+        {
+          filename = "__Furnitorio__/graphics/kitchencounterdrying/spritesheet.png",
+          priority = "extra-high",
+          width = 74,
+          height = 74,
+          direction_count = 4,
+          frame_count = 1,
+          scale = 0.5,
+        },
+     -- Shadow layer
+        {
+          filename = "__Furnitorio__/graphics/kitchencounterdrying/shadowspritesheet.png",
+          priority = "high",
+          width = 74,
+          height = 74,
+          direction_count = 4,
+          shift = {.3, 0},
+          draw_as_shadow = true,
+          scale = 0.5,
+        },
+      },
+    }),
+  },
+  render_layer = "object",
+},
+
 -- Define the kitchencountersink entity
 {
   type = "assembling-machine",
@@ -845,6 +1161,59 @@ data:extend({
   },
   render_layer = "object",
 },
+-- Define the kitchencountersinkdirty entity
+{
+  type = "assembling-machine",
+  name = "kitchencountersinkdirty",
+  icon = "__Furnitorio__/graphics/kitchencountersinkdirty/icon.png",
+  icon_size = 128,
+  icon_scale = .5,
+  flags = {"placeable-neutral", "placeable-player", "player-creation"},
+  minable = {mining_time = 0.1, result = "kitchencountersinkdirty"},
+  max_health = 200,
+  corpse = "small-remnants",
+  dying_explosion = "medium-explosion",
+  resistances = {{type = "fire", percent = 50}},
+  collision_box = {{-0.35, -0.4}, {0.35, 0.4}},
+  selection_box = {{-0.35, -0.4}, {0.35, 0.4}},
+  energy_source = {
+    type = "void",
+    emissions_per_minute = { pollution = 0 },
+  },
+  energy_usage = "10kW",
+  crafting_speed = 1,
+  crafting_categories = {"dummy-category"},
+  ingredient_count = 1,
+  graphics_set = {
+    animation = make_4way_animation_from_spritesheet(
+    {
+      layers = {
+        {
+          filename = "__Furnitorio__/graphics/kitchencountersinkdirty/spritesheet.png",
+          priority = "extra-high",
+          width = 74,
+          height = 74,
+          direction_count = 4,
+          frame_count = 1,
+          scale = 0.5,
+        },
+     -- Shadow layer
+        {
+          filename = "__Furnitorio__/graphics/kitchencountersinkdirty/shadowspritesheet.png",
+          priority = "high",
+          width = 74,
+          height = 74,
+          direction_count = 4,
+          shift = {.3, 0},
+          draw_as_shadow = true,
+          scale = 0.5,
+        },
+      },
+    }),
+  },
+  render_layer = "object",
+},
+
 -- Define the fireextinguisher entity
 {
   type = "assembling-machine",
@@ -887,6 +1256,110 @@ data:extend({
           priority = "high",
           width = 48,
           height = 48,
+          direction_count = 4,
+          shift = {.3, 0},
+          draw_as_shadow = true,
+          scale = 0.5,
+        },
+      },
+    }),
+  },
+  render_layer = "object",
+},
+-- Define the pallet entity
+{
+  type = "assembling-machine",
+  name = "pallet",
+  icon = "__Furnitorio__/graphics/pallet/icon.png",
+  icon_size = 128,
+  icon_scale = .5,
+  flags = {"placeable-neutral", "placeable-player", "player-creation"},
+  minable = {mining_time = 0.1, result = "pallet"},
+  max_health = 200,
+  corpse = "small-remnants",
+  dying_explosion = "medium-explosion",
+  resistances = {{type = "fire", percent = 50}},
+  collision_box = {{-0.25, -0.3}, {0.25, 0.3}},
+  selection_box = {{-0.25, -0.3}, {0.25, 0.3}},
+  energy_source = {
+    type = "void",
+    emissions_per_minute = { pollution = 0 },
+  },
+  energy_usage = "10kW",
+  crafting_speed = 1,
+  crafting_categories = {"dummy-category"},
+  ingredient_count = 1,
+  graphics_set = {
+    animation = make_4way_animation_from_spritesheet(
+    {
+      layers = {
+        {
+          filename = "__Furnitorio__/graphics/pallet/spritesheet.png",
+          priority = "extra-high",
+          width = 48,
+          height = 48,
+          direction_count = 4,
+          frame_count = 1,
+          scale = 0.5,
+        },
+     -- Shadow layer
+        {
+          filename = "__Furnitorio__/graphics/pallet/shadowspritesheet.png",
+          priority = "high",
+          width = 48,
+          height = 48,
+          direction_count = 4,
+          shift = {.3, 0},
+          draw_as_shadow = true,
+          scale = 0.5,
+        },
+      },
+    }),
+  },
+  render_layer = "object",
+},
+-- Define the palletbarrels entity
+{
+  type = "assembling-machine",
+  name = "palletbarrels",
+  icon = "__Furnitorio__/graphics/palletbarrels/icon.png",
+  icon_size = 128,
+  icon_scale = .5,
+  flags = {"placeable-neutral", "placeable-player", "player-creation"},
+  minable = {mining_time = 0.1, result = "palletbarrels"},
+  max_health = 200,
+  corpse = "small-remnants",
+  dying_explosion = "medium-explosion",
+  resistances = {{type = "fire", percent = 50}},
+  collision_box = {{-0.25, -0.3}, {0.25, 0.3}},
+  selection_box = {{-0.25, -0.3}, {0.25, 0.3}},
+  energy_source = {
+    type = "void",
+    emissions_per_minute = { pollution = 0 },
+  },
+  energy_usage = "10kW",
+  crafting_speed = 1,
+  crafting_categories = {"dummy-category"},
+  ingredient_count = 1,
+  graphics_set = {
+    animation = make_4way_animation_from_spritesheet(
+    {
+      layers = {
+        {
+          filename = "__Furnitorio__/graphics/palletbarrels/spritesheet.png",
+          priority = "extra-high",
+          width = 64,
+          height = 64,
+          direction_count = 4,
+          frame_count = 1,
+          scale = 0.5,
+        },
+     -- Shadow layer
+        {
+          filename = "__Furnitorio__/graphics/palletbarrels/shadowspritesheet.png",
+          priority = "high",
+          width = 64,
+          height = 64,
           direction_count = 4,
           shift = {.3, 0},
           draw_as_shadow = true,

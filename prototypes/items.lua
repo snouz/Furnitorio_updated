@@ -33,6 +33,22 @@ data:extend({
     order = "b[bed2x2]",
     stack_size = 100,
   },
+{
+    type = "item",
+    name = "bookshelf",
+    icons = {
+      {
+        icon = "__Furnitorio__/graphics/bookshelf/icon.png",
+        icon_size = 128,
+        icon_scale = .5,
+      },
+    },
+    place_result = "bookshelf",
+    subgroup = "raw-resource",
+    order = "b[bookshelf]",
+    stack_size = 100,
+  },
+
  {
     type = "item",
     name = "computerdesk1x2",
@@ -173,6 +189,67 @@ data:extend({
   },
 {
     type = "item",
+    name = "woodchair",
+    icons = {
+      {
+        icon = "__Furnitorio__/graphics/woodchair/icon.png",
+        icon_size = 128,
+        icon_scale = .5,
+      },
+    },
+    place_result = "woodchair",
+    subgroup = "raw-resource",
+    order = "b[woodchair]",
+    stack_size = 100,
+  },
+{
+    type = "item",
+    name = "woodtable2x3",
+    icons = {
+      {
+        icon = "__Furnitorio__/graphics/woodtable2x3/icon.png",
+        icon_size = 128,
+        icon_scale = .5,
+      },
+    },
+    place_result = "woodtable2x3",
+    subgroup = "raw-resource",
+    order = "b[woodtable2x3]",
+    stack_size = 100,
+  },
+{
+    type = "item",
+    name = "woodtable2x2",
+    icons = {
+      {
+        icon = "__Furnitorio__/graphics/woodtable2x2/icon.png",
+        icon_size = 128,
+        icon_scale = .5,
+      },
+    },
+    place_result = "woodtable2x2",
+    subgroup = "raw-resource",
+    order = "b[woodtable2x2]",
+    stack_size = 100,
+  },
+{
+    type = "item",
+    name = "woodtable1x1",
+    icons = {
+      {
+        icon = "__Furnitorio__/graphics/woodtable1x1/icon.png",
+        icon_size = 128,
+        icon_scale = .5,
+      },
+    },
+    place_result = "woodtable1x1",
+    subgroup = "raw-resource",
+    order = "b[woodtable1x1]",
+    stack_size = 100,
+  },
+
+{
+    type = "item",
     name = "sofa1x2",
     icons = {
       {
@@ -186,7 +263,6 @@ data:extend({
     order = "b[sofa1x2]",
     stack_size = 100,
   },
-
 {
     type = "item",
     name = "kitchencounter",
@@ -204,6 +280,52 @@ data:extend({
   },
 {
     type = "item",
+    name = "pallet",
+    icons = {
+      {
+        icon = "__Furnitorio__/graphics/pallet/icon.png",
+        icon_size = 128,
+        icon_scale = .5,
+      },
+    },
+    place_result = "pallet",
+    subgroup = "raw-resource",
+    order = "b[pallet]",
+    stack_size = 100,
+  },
+{
+    type = "item",
+    name = "palletbarrels",
+    icons = {
+      {
+        icon = "__Furnitorio__/graphics/palletbarrels/icon.png",
+        icon_size = 128,
+        icon_scale = .5,
+      },
+    },
+    place_result = "palletbarrels",
+    subgroup = "raw-resource",
+    order = "b[palletbarrels]",
+    stack_size = 100,
+  },
+
+{
+    type = "item",
+    name = "kitchencounterdrying",
+    icons = {
+      {
+        icon = "__Furnitorio__/graphics/kitchencounterdrying/icon.png",
+        icon_size = 128,
+        icon_scale = .5,
+      },
+    },
+    place_result = "kitchencounterdrying",
+    subgroup = "raw-resource",
+    order = "b[kitchencounterdrying]",
+    stack_size = 100,
+  },
+{
+    type = "item",
     name = "kitchencountersink",
     icons = {
       {
@@ -217,6 +339,22 @@ data:extend({
     order = "b[kitchencountersink]",
     stack_size = 100,
   },
+{
+    type = "item",
+    name = "kitchencountersinkdirty",
+    icons = {
+      {
+        icon = "__Furnitorio__/graphics/kitchencountersinkdirty/icon.png",
+        icon_size = 128,
+        icon_scale = .5,
+      },
+    },
+    place_result = "kitchencountersinkdirty",
+    subgroup = "raw-resource",
+    order = "b[kitchencountersinkdirty]",
+    stack_size = 100,
+  },
+
 {
     type = "item",
     name = "crushbarrier",

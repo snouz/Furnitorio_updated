@@ -30,6 +30,99 @@ data:extend({
   },
 {
     type = "recipe",
+    name = "bookshelf",
+    energy_required = 6,
+    category = "furniture",
+    enabled = false,  -- Unlock via technology
+    ingredients = {
+      {type = "item", name = "wood", amount = 6},
+    },
+    results = {
+      {type = "item", name = "bookshelf", amount = 1},
+    },
+  },
+{
+    type = "recipe",
+    name = "woodchair",
+    energy_required = 3,
+    category = "furniture",
+    enabled = false,  -- Unlock via technology
+    ingredients = {
+      {type = "item", name = "wood", amount = 4},
+    },
+    results = {
+      {type = "item", name = "woodchair", amount = 1},
+    },
+  },
+{
+    type = "recipe",
+    name = "woodtable2x3",
+    energy_required = 5,
+    category = "furniture",
+    enabled = false,  -- Unlock via technology
+    ingredients = {
+      {type = "item", name = "wood", amount = 8},
+    },
+    results = {
+      {type = "item", name = "woodtable2x3", amount = 1},
+    },
+  },
+{
+    type = "recipe",
+    name = "woodtable2x2",
+    energy_required = 4,
+    category = "furniture",
+    enabled = false,  -- Unlock via technology
+    ingredients = {
+      {type = "item", name = "wood", amount = 6},
+    },
+    results = {
+      {type = "item", name = "woodtable2x2", amount = 1},
+    },
+  },
+{
+    type = "recipe",
+    name = "woodtable1x1",
+    energy_required = 3,
+    category = "furniture",
+    enabled = false,  -- Unlock via technology
+    ingredients = {
+      {type = "item", name = "wood", amount = 4},
+    },
+    results = {
+      {type = "item", name = "woodtable1x1", amount = 1},
+    },
+  },
+{
+    type = "recipe",
+    name = "pallet",
+    energy_required = 4,
+    category = "furniture",
+    enabled = false,  -- Unlock via technology
+    ingredients = {
+      {type = "item", name = "wood", amount = 1},
+    },
+    results = {
+      {type = "item", name = "pallet", amount = 2},
+    },
+  },
+{
+    type = "recipe",
+    name = "palletbarrels",
+    energy_required = 2,
+    category = "furniture",
+    enabled = false,  -- Unlock via technology
+    ingredients = {
+      {type = "item", name = "pallet", amount = 1},
+      {type = "item", name = "barrel", amount = 4},
+    },
+    results = {
+      {type = "item", name = "palletbarrels", amount = 1},
+    },
+  },
+
+{
+    type = "recipe",
     name = "firehydrant",
     energy_required = 8,
     category = "furniture",
@@ -186,6 +279,37 @@ data:extend({
       {type = "item", name = "kitchencounter", amount = 1},
     },
   },
+{
+    type = "recipe",
+    name = "kitchencounterdrying",
+    energy_required = 6,
+    category = "furniture",
+    enabled = false,  -- Unlock via technology
+    ingredients = {
+      {type = "item", name = "wood", amount = 4},
+      {type = "item", name = "iron-plate", amount = 1},
+    },
+    results = {
+      {type = "item", name = "kitchencounterdrying", amount = 1},
+    },
+  },
+
+{
+    type = "recipe",
+    name = "kitchencountersinkdirty",
+    energy_required = 6,
+    category = "furniture",
+    enabled = false,  -- Unlock via technology
+    ingredients = {
+      {type = "item", name = "wood", amount = 2},
+      {type = "item", name = "pipe", amount = 1},
+      {type = "item", name = "iron-plate", amount = 1},
+    },
+    results = {
+      {type = "item", name = "kitchencountersinkdirty", amount = 1},
+    },
+  },
+
 {
     type = "recipe",
     name = "kitchencountersink",
