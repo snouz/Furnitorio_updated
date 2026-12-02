@@ -6,6 +6,7 @@ data:extend({
 -- Define the bed1x2 entity
 {
   type = "assembling-machine",
+  bottleneck_ignore = true,
   name = "bed1x2",
   icon = "__Furnitorio__/graphics/bed1x2/icon.png",
   icon_size = 128,
@@ -58,6 +59,7 @@ data:extend({
 -- Define the bed2x2 entity
 {
   type = "assembling-machine",
+  bottleneck_ignore = true,
   name = "bed2x2",
   icon = "__Furnitorio__/graphics/bed2x2/icon.png",
   icon_size = 128,
@@ -110,6 +112,7 @@ data:extend({
 -- Define the bookshelf entity
 {
   type = "assembling-machine",
+  bottleneck_ignore = true,
   name = "bookshelf",
   icon = "__Furnitorio__/graphics/bookshelf/icon.png",
   icon_size = 128,
@@ -164,6 +167,7 @@ data:extend({
 -- Define the computerdesk1x2 entity
 {
   type = "assembling-machine",
+  bottleneck_ignore = true,
   name = "computerdesk1x2",
   icon = "__Furnitorio__/graphics/computerdesk1x2/icon.png",
   icon_size = 128,
@@ -217,6 +221,7 @@ data:extend({
 -- Define the wooddecoratedcabinet1x2 entity
 {
   type = "assembling-machine",
+  bottleneck_ignore = true,
   name = "wooddecoratedcabinet1x2",
   icon = "__Furnitorio__/graphics/wooddecoratedcabinet1x2/icon.png",
   icon_size = 128,
@@ -270,6 +275,7 @@ data:extend({
 -- Define the workdesk entity
 {
   type = "assembling-machine",
+  bottleneck_ignore = true,
   name = "workdesk",
   icon = "__Furnitorio__/graphics/workdesk/icon.png",
   icon_size = 128,
@@ -324,6 +330,7 @@ data:extend({
 -- Define the recordplayer entity
 {
   type = "assembling-machine",
+  bottleneck_ignore = true,
   name = "recordplayer",
   icon = "__Furnitorio__/graphics/recordplayer/icon.png",
   icon_size = 128,
@@ -377,6 +384,7 @@ data:extend({
 -- Define the desktop3dprinter entity
 {
   type = "assembling-machine",
+  bottleneck_ignore = true,
   name = "desktop3dprinter",
   icon = "__Furnitorio__/graphics/desktop3dprinter/icon.png",
   icon_size = 128,
@@ -430,6 +438,7 @@ data:extend({
 -- Define the easel entity
 {
   type = "assembling-machine",
+  bottleneck_ignore = true,
   name = "easel",
   icon = "__Furnitorio__/graphics/easel/icon.png",
   icon_size = 128,
@@ -484,6 +493,7 @@ data:extend({
 -- Define the computerdesk1x3 entity
 {
   type = "assembling-machine",
+  bottleneck_ignore = true,
   name = "computerdesk1x3",
   icon = "__Furnitorio__/graphics/computerdesk1x3/icon.png",
   icon_size = 128,
@@ -538,6 +548,7 @@ data:extend({
 -- Define the firehydrant entity
 {
   type = "assembling-machine",
+  bottleneck_ignore = true,
   name = "firehydrant",
   icon = "__Furnitorio__/graphics/firehydrant/icon.png",
   icon_size = 128,
@@ -590,6 +601,7 @@ data:extend({
 -- Define the trafficcone entity
 {
   type = "assembling-machine",
+  bottleneck_ignore = true,
   name = "trafficcone",
   icon = "__Furnitorio__/graphics/trafficcone/icon.png",
   icon_size = 128,
@@ -642,6 +654,7 @@ data:extend({
 -- Define the crushbarrier entity
 {
   type = "assembling-machine",
+  bottleneck_ignore = true,
   name = "crushbarrier",
   icon = "__Furnitorio__/graphics/crushbarrier/icon.png",
   icon_size = 128,
@@ -695,6 +708,7 @@ data:extend({
 -- Define the kitchenfridge entity
 {
   type = "assembling-machine",
+  bottleneck_ignore = true,
   name = "kitchenfridge",
   icon = "__Furnitorio__/graphics/kitchenfridge/icon.png",
   icon_size = 128,
@@ -970,6 +984,7 @@ data:extend({
 -- Define the woodtable2x3 entity
 {
   type = "assembling-machine",
+  bottleneck_ignore = true,
   name = "woodtable2x3",
   icon = "__Furnitorio__/graphics/woodtable2x3/icon.png",
   icon_size = 128,
@@ -1022,6 +1037,7 @@ data:extend({
 -- Define the woodtable2x2 entity
 {
   type = "assembling-machine",
+  bottleneck_ignore = true,
   name = "woodtable2x2",
   icon = "__Furnitorio__/graphics/woodtable2x2/icon.png",
   icon_size = 128,
@@ -1074,6 +1090,7 @@ data:extend({
 -- Define the woodtable1x1 entity
 {
   type = "assembling-machine",
+  bottleneck_ignore = true,
   name = "woodtable1x1",
   icon = "__Furnitorio__/graphics/woodtable1x1/icon.png",
   icon_size = 128,
@@ -1201,6 +1218,7 @@ data:extend({
 -- Define the kitchensink entity
 {
   type = "assembling-machine",
+  bottleneck_ignore = true,
   name = "kitchensink",
   icon = "__Furnitorio__/graphics/kitchensink/icon.png",
   icon_size = 128,
@@ -1255,6 +1273,7 @@ data:extend({
 -- Define the kitchenstove entity
 {
   type = "assembling-machine",
+  bottleneck_ignore = true,
   name = "kitchenstove",
   icon = "__Furnitorio__/graphics/kitchenstove/icon.png",
   icon_size = 128,
@@ -1307,6 +1326,7 @@ data:extend({
 -- Define the kitchenoven entity
 {
   type = "assembling-machine",
+  bottleneck_ignore = true,
   name = "kitchenoven",
   icon = "__Furnitorio__/graphics/kitchenoven/icon.png",
   icon_size = 128,
@@ -1360,6 +1380,7 @@ data:extend({
 -- Define the kitchencounter entity
 {
   type = "assembling-machine",
+  bottleneck_ignore = true,
   name = "kitchencounter",
   icon = "__Furnitorio__/graphics/kitchencounter/large/icon.png",
   icon_size = 128,
@@ -1412,6 +1433,7 @@ data:extend({
 -- Define the kitchencounterdrying entity
 {
   type = "assembling-machine",
+  bottleneck_ignore = true,
   name = "kitchencounterdrying",
   icon = "__Furnitorio__/graphics/kitchencounterdrying/large/icon.png",
   icon_size = 128,
@@ -1465,6 +1487,7 @@ data:extend({
 -- Define the kitchencountersink entity
 {
   type = "assembling-machine",
+  bottleneck_ignore = true,
   name = "kitchencountersink",
   icon = "__Furnitorio__/graphics/kitchencountersink/large/icon.png",
   icon_size = 128,
@@ -1517,6 +1540,7 @@ data:extend({
 -- Define the kitchencountersinkdirty entity
 {
   type = "assembling-machine",
+  bottleneck_ignore = true,
   name = "kitchencountersinkdirty",
   icon = "__Furnitorio__/graphics/kitchencountersinkdirty/large/icon.png",
   icon_size = 128,
@@ -1570,6 +1594,7 @@ data:extend({
 -- Define the fireextinguisher entity
 {
   type = "assembling-machine",
+  bottleneck_ignore = true,
   name = "fireextinguisher",
   icon = "__Furnitorio__/graphics/fireextinguisher/icon.png",
   icon_size = 128,
@@ -1622,6 +1647,7 @@ data:extend({
 -- Define the pallet entity
 {
   type = "assembling-machine",
+  bottleneck_ignore = true,
   name = "pallet",
   icon = "__Furnitorio__/graphics/pallet/icon.png",
   icon_size = 128,
@@ -1674,6 +1700,7 @@ data:extend({
 -- Define the palletbarrels entity
 {
   type = "assembling-machine",
+  bottleneck_ignore = true,
   name = "palletbarrels",
   icon = "__Furnitorio__/graphics/palletbarrels/icon.png",
   icon_size = 128,
@@ -1727,6 +1754,7 @@ data:extend({
 -- Define the pooltable2x3 entity
 {
   type = "assembling-machine",
+  bottleneck_ignore = true,
   name = "pooltable2x3",
   icon = "__Furnitorio__/graphics/pooltable2x3/icon.png",
   icon_size = 128,
@@ -1779,6 +1807,7 @@ data:extend({
 -- Define the poolcues entity
 {
   type = "assembling-machine",
+  bottleneck_ignore = true,
   name = "poolcues",
   icon = "__Furnitorio__/graphics/poolcues/icon.png",
   icon_size = 128,
