@@ -3,6 +3,10 @@ Version: 0.1.6
 Date: 2026-12-02
   Info:
     - Updated to 2.1 by snouz
+    - Structure rework
+  Graphics:
+    - Reworked icons
+    - Redone tech icons
 ---------------------------------------------------------------------------------------------------
 Version: 0.1.5
 Date: 2025-05-22
@@ -46,6 +50,6 @@ Date: 2024-12-29
 ---------------------------------------------------------------------------------------------------
 Version: 0.1.0
 Date: 2024 12-28
-  Major Features:
+  Features:
     - Initial release.
     - Added base furniture

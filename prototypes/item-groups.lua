@@ -3,7 +3,7 @@ data:extend({
         type = "item-group",
         name = "Furnitorio",
         order = "z",
-        icon = "__Furnitorio_updated__/graphics/wooddecoratedcabinet1x2/icon.png",
+        icon = "__Furnitorio_updated__/graphics/item-group/Furnitorio.png",
         icon_size = 128
     },
   {

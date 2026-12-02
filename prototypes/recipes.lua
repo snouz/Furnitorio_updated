@@ -233,7 +233,7 @@ data:extend({
       {type = "item", name = "recordplayer", amount = 1},
     },
   },
-{
+  {
     type = "recipe",
     name = "furnitoriodesktop3dprinter",
     energy_required = 8,
@@ -250,7 +250,7 @@ data:extend({
     },
   },
 
-{
+  {
     type = "recipe",
     name = "furnitoriocomputerdesk1x3",
     energy_required = 8,

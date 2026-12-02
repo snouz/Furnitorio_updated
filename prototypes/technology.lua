@@ -1,16 +1,13 @@
 -- technology.lua
+local techicons = "__Furnitorio_updated__/graphics/technology/"
 
 data:extend({
   {
     type = "technology",
-    name = "furniture",
+    name = "furnitoriotech_furniture",
     prerequisites = {"automation"},
-    icons = {
-      {
-        icon = "__Furnitorio_updated__/graphics/bed1x2/icon.png",
-        icon_size = 128,
-      },
-    },
+    icon = techicons .. "furnitoriotech_furniture.png",
+    icon_size = 256,
     unit = {
       count = 20,
       ingredients = {{"automation-science-pack", 1}},
@@ -30,14 +27,10 @@ data:extend({
   },
   {
     type = "technology",
-    name = "infrastructure",
-    prerequisites = {"furniture"},
-    icons = {
-      {
-        icon = "__Furnitorio_updated__/graphics/firehydrant/icon.png",
-        icon_size = 128,
-      },
-    },
+    name = "furnitoriotech_infrastructure",
+    prerequisites = {"furnitoriotech_furniture", "engine"},
+    icon = techicons .. "furnitoriotech_infrastructure.png",
+    icon_size = 256,
     unit = {
       count = 20,
       ingredients = {{"automation-science-pack", 1}},
@@ -51,19 +44,15 @@ data:extend({
       {type = "unlock-recipe", recipe = "furnitoriopalletbarrels"},
       {type = "unlock-recipe", recipe = "furnitorioworkdesk"},
       {type = "unlock-recipe", recipe = "furnitoriofloorbot"},
-      {type = "unlock-recipe", recipe = "engine-unit"},
+      --{type = "unlock-recipe", recipe = "engine-unit"},
     },
   },
 {
     type = "technology",
-    name = "kitchenfurniture",
-    prerequisites = {"furniture"},
-    icons = {
-      {
-        icon = "__Furnitorio_updated__/graphics/kitchenfridge/icon.png",
-        icon_size = 128,
-      },
-    },
+    name = "furnitoriotech_kitchenfurniture",
+    prerequisites = {"furnitoriotech_furniture"},
+    icon = techicons .. "furnitoriotech_kitchenfurniture.png",
+    icon_size = 256,
     unit = {
       count = 20,
       ingredients = {{"automation-science-pack", 1}},
@@ -83,14 +72,10 @@ data:extend({
   },
   {
     type = "technology",
-    name = "hobbies",
-    prerequisites = {"furniture"},
-    icons = {
-      {
-        icon = "__Furnitorio_updated__/graphics/recordplayer/icon.png",
-        icon_size = 128,
-      },
-    },
+    name = "furnitoriotech_hobbies",
+    prerequisites = {"furnitoriotech_furniture"},
+    icon = techicons .. "furnitoriotech_hobbies.png",
+    icon_size = 256,
     unit = {
       count = 20,
       ingredients = {{"automation-science-pack", 1}},

@@ -1,4 +1,5 @@
 -- items.lua
+local icons = "__Furnitorio_updated__/graphics/icon/"
 
 
 data:extend({
@@ -6,13 +7,8 @@ data:extend({
   {
     type = "item",
     name = "bed1x2",
-    icons = {
-      {
-        icon = "__Furnitorio_updated__/graphics/bed1x2/icon.png",
-        icon_size = 128,
-        icon_scale = .5,
-      },
-    },
+    icon = icons .. "bed1x2.png",
+    icon_size = 64,
     place_result = "bed1x2",
     subgroup = "furnituredecor",
     order = "furniture-decor-[bed1x2]",
@@ -21,13 +17,8 @@ data:extend({
  {
     type = "item",
     name = "bed2x2",
-    icons = {
-      {
-        icon = "__Furnitorio_updated__/graphics/bed2x2/icon.png",
-        icon_size = 128,
-        icon_scale = .5,
-      },
-    },
+    icon = icons .. "bed2x2.png",
+    icon_size = 64,
     place_result = "bed2x2",
     subgroup = "furnituredecor",
     order = "furniture-decor-[bed2x2]",
@@ -36,13 +27,8 @@ data:extend({
 {
     type = "item",
     name = "bookshelf",
-    icons = {
-      {
-        icon = "__Furnitorio_updated__/graphics/bookshelf/icon.png",
-        icon_size = 128,
-        icon_scale = .5,
-      },
-    },
+    icon = icons .. "bookshelf.png",
+    icon_size = 64,
     place_result = "bookshelf",
     subgroup = "furnituredecor",
     order = "furniture-decor-[bookshelf]",
@@ -52,13 +38,8 @@ data:extend({
  {
     type = "item",
     name = "computerdesk1x2",
-    icons = {
-      {
-        icon = "__Furnitorio_updated__/graphics/computerdesk1x2/icon.png",
-        icon_size = 128,
-        icon_scale = .5,
-      },
-    },
+    icon = icons .. "computerdesk1x2.png",
+    icon_size = 64,
     place_result = "computerdesk1x2",
     subgroup = "furnituredecor",
     order = "furniture-decor-[computerdesk1x2]",
@@ -67,13 +48,8 @@ data:extend({
 {
     type = "item",
     name = "computerdesk1x3",
-    icons = {
-      {
-        icon = "__Furnitorio_updated__/graphics/computerdesk1x3/icon.png",
-        icon_size = 128,
-        icon_scale = .5,
-      },
-    },
+    icon = icons .. "computerdesk1x3.png",
+    icon_size = 64,
     place_result = "computerdesk1x3",
     subgroup = "furnituredecor",
     order = "furniture-decor-[computerdesk1x3]",
@@ -83,13 +59,8 @@ data:extend({
 {
     type = "item",
     name = "firehydrant",
-    icons = {
-      {
-        icon = "__Furnitorio_updated__/graphics/firehydrant/icon.png",
-        icon_size = 128,
-        icon_scale = .5,
-      },
-    },
+    icon = icons .. "firehydrant.png",
+    icon_size = 64,
     place_result = "firehydrant",
     subgroup = "furnitureoutside",
     order = "furniture-outside-[firehydrant]",
@@ -98,13 +69,8 @@ data:extend({
 {
     type = "item",
     name = "trafficcone",
-    icons = {
-      {
-        icon = "__Furnitorio_updated__/graphics/trafficcone/icon.png",
-        icon_size = 128,
-        icon_scale = .5,
-      },
-    },
+    icon = icons .. "trafficcone.png",
+    icon_size = 64,
     place_result = "trafficcone",
     subgroup = "furnitureoutside",
     order = "furniture-outside-[trafficcone]",
@@ -113,13 +79,8 @@ data:extend({
 {
     type = "item",
     name = "kitchenfridge",
-    icons = {
-      {
-        icon = "__Furnitorio_updated__/graphics/kitchenfridge/icon.png",
-        icon_size = 128,
-        icon_scale = .5,
-      },
-    },
+    icon = icons .. "kitchenfridge.png",
+    icon_size = 64,
     place_result = "kitchenfridge",
     subgroup = "furniturekitchen",
     order = "furniture-kitchen-[kitchenfridge]",
@@ -128,13 +89,8 @@ data:extend({
 {
     type = "item",
     name = "kitchenoven",
-    icons = {
-      {
-        icon = "__Furnitorio_updated__/graphics/kitchenoven/icon.png",
-        icon_size = 128,
-        icon_scale = .5,
-      },
-    },
+    icon = icons .. "kitchenoven.png",
+    icon_size = 64,
     place_result = "kitchenoven",
     subgroup = "furniturekitchen",
     order = "furniture-kitchen-[kitchenoven]",
@@ -143,13 +99,8 @@ data:extend({
 {
     type = "item",
     name = "wooddecoratedcabinet1x2",
-    icons = {
-      {
-        icon = "__Furnitorio_updated__/graphics/wooddecoratedcabinet1x2/icon.png",
-        icon_size = 128,
-        icon_scale = .5,
-      },
-    },
+    icon = icons .. "wooddecoratedcabinet1x2.png",
+    icon_size = 64,
     place_result = "wooddecoratedcabinet1x2",
     subgroup = "furnituredecor",
     order = "furniture-decor-[wooddecoratedcabinet1x2]",
@@ -159,13 +110,8 @@ data:extend({
 {
     type = "item",
     name = "kitchenstove",
-    icons = {
-      {
-        icon = "__Furnitorio_updated__/graphics/kitchenstove/icon.png",
-        icon_size = 128,
-        icon_scale = .5,
-      },
-    },
+    icon = icons .. "kitchenstove.png",
+    icon_size = 64,
     place_result = "kitchenstove",
     subgroup = "furniturekitchen",
     order = "furniture-kitchen-[kitchenstove]",
@@ -175,13 +121,8 @@ data:extend({
 {
     type = "item",
     name = "sofa1x1",
-    icons = {
-      {
-        icon = "__Furnitorio_updated__/graphics/sofa1x1/icon.png",
-        icon_size = 128,
-        icon_scale = .5,
-      },
-    },
+    icon = icons .. "sofa1x1.png",
+    icon_size = 64,
     place_result = "sofa1x1",
     subgroup = "furniturechairs",
     order = "furniture-chair[sofa1x1]",
@@ -190,13 +131,8 @@ data:extend({
 {
     type = "item",
     name = "woodchair",
-    icons = {
-      {
-        icon = "__Furnitorio_updated__/graphics/woodchair/icon.png",
-        icon_size = 128,
-        icon_scale = .5,
-      },
-    },
+    icon = icons .. "woodchair.png",
+    icon_size = 64,
     place_result = "woodchair",
     subgroup = "furniturechairs",
     order = "furniture-chair-[woodchair]",
@@ -205,13 +141,8 @@ data:extend({
 {
     type = "item",
     name = "woodtable2x3",
-    icons = {
-      {
-        icon = "__Furnitorio_updated__/graphics/woodtable2x3/icon.png",
-        icon_size = 128,
-        icon_scale = .5,
-      },
-    },
+    icon = icons .. "woodtable2x3.png",
+    icon_size = 64,
     place_result = "woodtable2x3",
     subgroup = "furnituredecor",
     order = "furniture-table[woodtable2x3]",
@@ -220,13 +151,8 @@ data:extend({
 {
     type = "item",
     name = "woodtable2x2",
-    icons = {
-      {
-        icon = "__Furnitorio_updated__/graphics/woodtable2x2/icon.png",
-        icon_size = 128,
-        icon_scale = .5,
-      },
-    },
+    icon = icons .. "woodtable2x2.png",
+    icon_size = 64,
     place_result = "woodtable2x2",
     subgroup = "furnituredecor",
     order = "furniture-table[woodtable2x2]",
@@ -235,13 +161,8 @@ data:extend({
 {
     type = "item",
     name = "woodtable1x1",
-    icons = {
-      {
-        icon = "__Furnitorio_updated__/graphics/woodtable1x1/icon.png",
-        icon_size = 128,
-        icon_scale = .5,
-      },
-    },
+    icon = icons .. "woodtable1x1.png",
+    icon_size = 64,
     place_result = "woodtable1x1",
     subgroup = "furnituredecor",
     order = "furniture-table[woodtable1x1]",
@@ -250,13 +171,8 @@ data:extend({
 {
     type = "item",
     name = "recordplayer",
-    icons = {
-      {
-        icon = "__Furnitorio_updated__/graphics/recordplayer/icon.png",
-        icon_size = 128,
-        icon_scale = .5,
-      },
-    },
+    icon = icons .. "recordplayer.png",
+    icon_size = 64,
     place_result = "recordplayer",
     subgroup = "furnituredecor",
     order = "furniture-decor-[recordplayer]",
@@ -265,13 +181,8 @@ data:extend({
 {
     type = "item",
     name = "desktop3dprinter",
-    icons = {
-      {
-        icon = "__Furnitorio_updated__/graphics/desktop3dprinter/icon.png",
-        icon_size = 128,
-        icon_scale = .5,
-      },
-    },
+    icon = icons .. "desktop3dprinter.png",
+    icon_size = 64,
     place_result = "desktop3dprinter",
     subgroup = "furnituredecor",
     order = "furniture-decor-[desktop3dprinter]",
@@ -280,13 +191,8 @@ data:extend({
 {
     type = "item",
     name = "easel",
-    icons = {
-      {
-        icon = "__Furnitorio_updated__/graphics/easel/icon.png",
-        icon_size = 128,
-        icon_scale = .5,
-      },
-    },
+    icon = icons .. "easel.png",
+    icon_size = 64,
     place_result = "easel",
     subgroup = "furnituredecor",
     order = "furniture-decor-[easel]",
@@ -296,13 +202,8 @@ data:extend({
 {
     type = "item",
     name = "sofa1x2",
-    icons = {
-      {
-        icon = "__Furnitorio_updated__/graphics/sofa1x2/icon.png",
-        icon_size = 128,
-        icon_scale = .5,
-      },
-    },
+    icon = icons .. "sofa1x2.png",
+    icon_size = 64,
     place_result = "sofa1x2",
     subgroup = "furniturechairs",
     order = "furniture-chair-[sofa1x2]",
@@ -311,13 +212,8 @@ data:extend({
 {
     type = "item",
     name = "kitchencounter",
-    icons = {
-      {
-        icon = "__Furnitorio_updated__/graphics/kitchencounter/icon.png",
-        icon_size = 128,
-        icon_scale = .5,
-      },
-    },
+    icon = icons .. "kitchencounter.png",
+    icon_size = 64,
     place_result = "kitchencounter",
     subgroup = "furniturekitchen",
     order = "furniture-kitchen-[kitchencounter]",
@@ -326,13 +222,8 @@ data:extend({
 {
     type = "item",
     name = "pallet",
-    icons = {
-      {
-        icon = "__Furnitorio_updated__/graphics/pallet/icon.png",
-        icon_size = 128,
-        icon_scale = .5,
-      },
-    },
+    icon = icons .. "pallet.png",
+    icon_size = 64,
     place_result = "pallet",
     subgroup = "furnitureindustrial",
     order = "furniture-industrial-[pallet]",
@@ -341,13 +232,8 @@ data:extend({
 {
     type = "item",
     name = "palletbarrels",
-    icons = {
-      {
-        icon = "__Furnitorio_updated__/graphics/palletbarrels/icon.png",
-        icon_size = 128,
-        icon_scale = .5,
-      },
-    },
+    icon = icons .. "palletbarrels.png",
+    icon_size = 64,
     place_result = "palletbarrels",
     subgroup = "furnitureindustrial",
     order = "furniture-industrial-[palletbarrels]",
@@ -357,13 +243,8 @@ data:extend({
 {
     type = "item",
     name = "kitchencounterdrying",
-    icons = {
-      {
-        icon = "__Furnitorio_updated__/graphics/kitchencounterdrying/icon.png",
-        icon_size = 128,
-        icon_scale = .5,
-      },
-    },
+    icon = icons .. "kitchencounterdrying.png",
+    icon_size = 64,
     place_result = "kitchencounterdrying",
     subgroup = "furniturekitchen",
     order = "furniture-kitchen-[kitchencounterdrying]",
@@ -372,13 +253,8 @@ data:extend({
 {
     type = "item",
     name = "kitchencountersink",
-    icons = {
-      {
-        icon = "__Furnitorio_updated__/graphics/kitchencountersink/icon.png",
-        icon_size = 128,
-        icon_scale = .5,
-      },
-    },
+    icon = icons .. "kitchencountersink.png",
+    icon_size = 64,
     place_result = "kitchencountersink",
     subgroup = "furniturekitchen",
     order = "furniture-kitchen-[kitchencountersink]",
@@ -387,13 +263,8 @@ data:extend({
 {
     type = "item",
     name = "kitchencountersinkdirty",
-    icons = {
-      {
-        icon = "__Furnitorio_updated__/graphics/kitchencountersinkdirty/icon.png",
-        icon_size = 128,
-        icon_scale = .5,
-      },
-    },
+    icon = icons .. "kitchencountersinkdirty.png",
+    icon_size = 64,
     place_result = "kitchencountersinkdirty",
     subgroup = "furniturekitchen",
     order = "furniture-kitchen-[kitchencountersinkdirty]",
@@ -403,13 +274,8 @@ data:extend({
 {
     type = "item",
     name = "crushbarrier",
-    icons = {
-      {
-        icon = "__Furnitorio_updated__/graphics/crushbarrier/icon.png",
-        icon_size = 128,
-        icon_scale = .5,
-      },
-    },
+    icon = icons .. "crushbarrier.png",
+    icon_size = 64,
     place_result = "crushbarrier",
     subgroup = "furnitureoutside",
     order = "furniture-outside-[crushbarrier]",
@@ -419,13 +285,8 @@ data:extend({
 {
     type = "item",
     name = "kitchensink",
-    icons = {
-      {
-        icon = "__Furnitorio_updated__/graphics/kitchensink/icon.png",
-        icon_size = 128,
-        icon_scale = .5,
-      },
-    },
+    icon = icons .. "kitchensink.png",
+    icon_size = 64,
     place_result = "kitchensink",
     subgroup = "furniturekitchen",
     order = "furniture-kitchen-[kitchensink]",
@@ -435,13 +296,8 @@ data:extend({
 {
     type = "item",
     name = "fireextinguisher",
-    icons = {
-      {
-        icon = "__Furnitorio_updated__/graphics/fireextinguisher/icon.png",
-        icon_size = 128,
-        icon_scale = .5,
-      },
-    },
+    icon = icons .. "fireextinguisher.png",
+    icon_size = 64,
     place_result = "fireextinguisher",
     subgroup = "furnitureindustrial",
     order = "furniture-kitchen[fireextinguisher]",
@@ -450,13 +306,8 @@ data:extend({
 {
     type = "item",
     name = "workdesk",
-    icons = {
-      {
-        icon = "__Furnitorio_updated__/graphics/workdesk/icon.png",
-        icon_size = 128,
-        icon_scale = .5,
-      },
-    },
+    icon = icons .. "workdesk.png",
+    icon_size = 64,
     place_result = "workdesk",
     subgroup = "furnituredecor",
     order = "furniture-decor-[workdesk]",
@@ -465,13 +316,8 @@ data:extend({
 {
     type = "item",
     name = "officechair",
-    icons = {
-      {
-        icon = "__Furnitorio_updated__/graphics/officechair/icon.png",
-        icon_size = 128,
-        icon_scale = .5,
-      },
-    },
+    icon = icons .. "officechair.png",
+    icon_size = 64,
     place_result = "officechair",
     subgroup = "furniturechairs",
     order = "furniture-chair-[officechair]",
@@ -481,13 +327,8 @@ data:extend({
 {
     type = "item",
     name = "pooltable2x3",
-    icons = {
-      {
-        icon = "__Furnitorio_updated__/graphics/pooltable2x3/icon.png",
-        icon_size = 128,
-        icon_scale = .5,
-      },
-    },
+    icon = icons .. "pooltable2x3.png",
+    icon_size = 64,
     place_result = "pooltable2x3",
     subgroup = "furnituredecor",
     order = "furniture-decor-[pooltable2x3]",
@@ -496,13 +337,8 @@ data:extend({
 {
     type = "item",
     name = "poolcues",
-    icons = {
-      {
-        icon = "__Furnitorio_updated__/graphics/poolcues/icon.png",
-        icon_size = 128,
-        icon_scale = .5,
-      },
-    },
+    icon = icons .. "poolcues.png",
+    icon_size = 64,
     place_result = "poolcues",
     subgroup = "furnituredecor",
     order = "furniture-decor-[poolcues]",
@@ -511,13 +347,8 @@ data:extend({
 {
     type = "item",
     name = "floorbot",
-    icons = {
-      {
-        icon = "__Furnitorio_updated__/graphics/floorbot/icon.png",
-        icon_size = 128,
-        icon_scale = .5,
-      },
-    },
+    icon = icons .. "floorbot.png",
+    icon_size = 64,
     place_result = "floorbot",
     subgroup = "furnitureindustrial",
     order = "furniture-a-vehicles-[floorbot]",
