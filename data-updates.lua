@@ -18,3 +18,7 @@ for _, machine_name in ipairs(assembling_machines) do
     table.insert(machine.crafting_categories, "furniture")
   end
 end
+
+-- Make furniture hand-craftable
+local character = data.raw["character"]["character"]
+table.insert(character.crafting_categories, "furniture")
