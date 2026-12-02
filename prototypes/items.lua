@@ -1,0 +1,268 @@
+-- items.lua
+
+
+data:extend({
+-- __________________________________________Furniture__________________________________________
+  {
+    type = "item",
+    name = "bed1x2",
+    icons = {
+      {
+        icon = "__Furnitorio__/graphics/bed1x2/bedicon.png",
+        icon_size = 128,
+        icon_scale = .5,
+      },
+    },
+    place_result = "bed1x2",
+    subgroup = "raw-resource",
+    order = "b[bed1x2]",
+    stack_size = 100,
+  },
+ {
+    type = "item",
+    name = "bed2x2",
+    icons = {
+      {
+        icon = "__Furnitorio__/graphics/bed2x2/icon.png",
+        icon_size = 128,
+        icon_scale = .5,
+      },
+    },
+    place_result = "bed2x2",
+    subgroup = "raw-resource",
+    order = "b[bed2x2]",
+    stack_size = 100,
+  },
+ {
+    type = "item",
+    name = "computerdesk1x2",
+    icons = {
+      {
+        icon = "__Furnitorio__/graphics/computerdesk1x2/icon.png",
+        icon_size = 128,
+        icon_scale = .5,
+      },
+    },
+    place_result = "computerdesk1x2",
+    subgroup = "raw-resource",
+    order = "b[computerdesk1x2]",
+    stack_size = 100,
+  },
+{
+    type = "item",
+    name = "computerdesk1x3",
+    icons = {
+      {
+        icon = "__Furnitorio__/graphics/computerdesk1x3/icon.png",
+        icon_size = 128,
+        icon_scale = .5,
+      },
+    },
+    place_result = "computerdesk1x3",
+    subgroup = "raw-resource",
+    order = "b[computerdesk1x3]",
+    stack_size = 100,
+  },
+
+{
+    type = "item",
+    name = "firehydrant",
+    icons = {
+      {
+        icon = "__Furnitorio__/graphics/firehydrant/icon.png",
+        icon_size = 128,
+        icon_scale = .5,
+      },
+    },
+    place_result = "firehydrant",
+    subgroup = "raw-resource",
+    order = "b[firehydrant]",
+    stack_size = 100,
+  },
+{
+    type = "item",
+    name = "trafficcone",
+    icons = {
+      {
+        icon = "__Furnitorio__/graphics/trafficcone/icon.png",
+        icon_size = 128,
+        icon_scale = .5,
+      },
+    },
+    place_result = "trafficcone",
+    subgroup = "raw-resource",
+    order = "b[trafficcone]",
+    stack_size = 100,
+  },
+{
+    type = "item",
+    name = "kitchenfridge",
+    icons = {
+      {
+        icon = "__Furnitorio__/graphics/kitchenfridge/icon.png",
+        icon_size = 128,
+        icon_scale = .5,
+      },
+    },
+    place_result = "kitchenfridge",
+    subgroup = "raw-resource",
+    order = "b[kitchenfridge]",
+    stack_size = 100,
+  },
+{
+    type = "item",
+    name = "kitchenoven",
+    icons = {
+      {
+        icon = "__Furnitorio__/graphics/kitchenoven/icon.png",
+        icon_size = 128,
+        icon_scale = .5,
+      },
+    },
+    place_result = "kitchenoven",
+    subgroup = "raw-resource",
+    order = "b[kitchenoven]",
+    stack_size = 100,
+  },
+{
+    type = "item",
+    name = "wooddecoratedcabinet1x2",
+    icons = {
+      {
+        icon = "__Furnitorio__/graphics/wooddecoratedcabinet1x2/icon.png",
+        icon_size = 128,
+        icon_scale = .5,
+      },
+    },
+    place_result = "wooddecoratedcabinet1x2",
+    subgroup = "raw-resource",
+    order = "b[wooddecoratedcabinet1x2]",
+    stack_size = 100,
+  },
+
+{
+    type = "item",
+    name = "kitchenstove",
+    icons = {
+      {
+        icon = "__Furnitorio__/graphics/kitchenstove/icon.png",
+        icon_size = 128,
+        icon_scale = .5,
+      },
+    },
+    place_result = "kitchenstove",
+    subgroup = "raw-resource",
+    order = "b[kitchenstove]",
+    stack_size = 100,
+  },
+
+{
+    type = "item",
+    name = "sofa1x1",
+    icons = {
+      {
+        icon = "__Furnitorio__/graphics/sofa1x1/icon.png",
+        icon_size = 128,
+        icon_scale = .5,
+      },
+    },
+    place_result = "sofa1x1",
+    subgroup = "raw-resource",
+    order = "b[sofa1x1]",
+    stack_size = 100,
+  },
+{
+    type = "item",
+    name = "sofa1x2",
+    icons = {
+      {
+        icon = "__Furnitorio__/graphics/sofa1x2/icon.png",
+        icon_size = 128,
+        icon_scale = .5,
+      },
+    },
+    place_result = "sofa1x2",
+    subgroup = "raw-resource",
+    order = "b[sofa1x2]",
+    stack_size = 100,
+  },
+
+{
+    type = "item",
+    name = "kitchencounter",
+    icons = {
+      {
+        icon = "__Furnitorio__/graphics/kitchencounter/icon.png",
+        icon_size = 128,
+        icon_scale = .5,
+      },
+    },
+    place_result = "kitchencounter",
+    subgroup = "raw-resource",
+    order = "b[kitchencounter]",
+    stack_size = 100,
+  },
+{
+    type = "item",
+    name = "kitchencountersink",
+    icons = {
+      {
+        icon = "__Furnitorio__/graphics/kitchencountersink/icon.png",
+        icon_size = 128,
+        icon_scale = .5,
+      },
+    },
+    place_result = "kitchencountersink",
+    subgroup = "raw-resource",
+    order = "b[kitchencountersink]",
+    stack_size = 100,
+  },
+{
+    type = "item",
+    name = "crushbarrier",
+    icons = {
+      {
+        icon = "__Furnitorio__/graphics/crushbarrier/icon.png",
+        icon_size = 128,
+        icon_scale = .5,
+      },
+    },
+    place_result = "crushbarrier",
+    subgroup = "raw-resource",
+    order = "b[crushbarrier]",
+    stack_size = 100,
+  },
+
+{
+    type = "item",
+    name = "kitchensink",
+    icons = {
+      {
+        icon = "__Furnitorio__/graphics/kitchensink/icon.png",
+        icon_size = 128,
+        icon_scale = .5,
+      },
+    },
+    place_result = "kitchensink",
+    subgroup = "raw-resource",
+    order = "b[kitchensink]",
+    stack_size = 100,
+  },
+
+{
+    type = "item",
+    name = "fireextinguisher",
+    icons = {
+      {
+        icon = "__Furnitorio__/graphics/fireextinguisher/icon.png",
+        icon_size = 128,
+        icon_scale = .5,
+      },
+    },
+    place_result = "fireextinguisher",
+    subgroup = "raw-resource",
+    order = "b[fireextinguisher]",
+    stack_size = 100,
+  },
+
+})
