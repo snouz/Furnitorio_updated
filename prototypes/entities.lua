@@ -779,44 +779,44 @@ data:extend({
   weight = 200,
   energy_per_hit_point = 0.5,
   animation = {
-      layers = {
-        {
-          filename = "__Furnitorio_updated__/graphics/entity/sofa1x1/spritesheet.png",
-          priority = "low",
-          width = 215,
-          height = 204,
-          direction_count = 16,
-          shift = {0, 0},
-          line_length = 4,     -- Number of frames per row (4 columns)
-          frame_count = 1,
-          scale = 0.2,
-        },
-        {
-          filename = "__Furnitorio_updated__/graphics/entity/sofa1x1/tintsheet.png",
-          priority = "low",
-          width = 215,
-          height = 204,
-          apply_runtime_tint = true,
-          direction_count = 16,
-          shift = {0, 0},
-          line_length = 4,     -- Number of frames per row (4 columns)
-          frame_count = 1,
-          scale = 0.2,
-        },
-     -- Shadow layer
-        {
-          filename = "__Furnitorio_updated__/graphics/entity/sofa1x1/shadowspritesheet.png",
-          priority = "high",
-          width = 263,
-          height = 143,
-          direction_count = 16,
-          shift = {0.3, 0},
-          line_length = 4,     -- Number of frames per row (4 columns)
-          draw_as_shadow = true,
-          scale = 0.199,
-        },
+    layers = {
+      {
+        filename = "__Furnitorio_updated__/graphics/entity/sofa1x1/spritesheet.png",
+        priority = "low",
+        width = 215,
+        height = 204,
+        direction_count = 16,
+        shift = {0, 0},
+        line_length = 4,     -- Number of frames per row (4 columns)
+        frame_count = 1,
+        scale = 0.2,
+      },
+      {
+        filename = "__Furnitorio_updated__/graphics/entity/sofa1x1/tintsheet.png",
+        priority = "low",
+        width = 215,
+        height = 204,
+        apply_runtime_tint = true,
+        direction_count = 16,
+        shift = {0, 0},
+        line_length = 4,     -- Number of frames per row (4 columns)
+        frame_count = 1,
+        scale = 0.2,
+      },
+   -- Shadow layer
+      {
+        filename = "__Furnitorio_updated__/graphics/entity/sofa1x1/shadowspritesheet.png",
+        priority = "high",
+        width = 263,
+        height = 143,
+        direction_count = 16,
+        shift = {0.3, 0},
+        line_length = 4,     -- Number of frames per row (4 columns)
+        draw_as_shadow = true,
+        scale = 0.199,
       },
     },
+  },
   render_layer = "object",
 },
 -- Define the woodchair entity

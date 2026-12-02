@@ -7,6 +7,7 @@ Date: 2026-12-02
   Graphics:
     - Reworked icons
     - Redone tech icons
+    - Redone thumbnail
 ---------------------------------------------------------------------------------------------------
 Version: 0.1.5
 Date: 2025-05-22
