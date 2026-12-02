@@ -8,7 +8,7 @@ data:extend({
     name = "bed1x2",
     icons = {
       {
-        icon = "__Furnitorio__/graphics/bed1x2/icon.png",
+        icon = "__Furnitorio_updated__/graphics/bed1x2/icon.png",
         icon_size = 128,
         icon_scale = .5,
       },
@@ -23,7 +23,7 @@ data:extend({
     name = "bed2x2",
     icons = {
       {
-        icon = "__Furnitorio__/graphics/bed2x2/icon.png",
+        icon = "__Furnitorio_updated__/graphics/bed2x2/icon.png",
         icon_size = 128,
         icon_scale = .5,
       },
@@ -38,7 +38,7 @@ data:extend({
     name = "bookshelf",
     icons = {
       {
-        icon = "__Furnitorio__/graphics/bookshelf/icon.png",
+        icon = "__Furnitorio_updated__/graphics/bookshelf/icon.png",
         icon_size = 128,
         icon_scale = .5,
       },
@@ -54,7 +54,7 @@ data:extend({
     name = "computerdesk1x2",
     icons = {
       {
-        icon = "__Furnitorio__/graphics/computerdesk1x2/icon.png",
+        icon = "__Furnitorio_updated__/graphics/computerdesk1x2/icon.png",
         icon_size = 128,
         icon_scale = .5,
       },
@@ -69,7 +69,7 @@ data:extend({
     name = "computerdesk1x3",
     icons = {
       {
-        icon = "__Furnitorio__/graphics/computerdesk1x3/icon.png",
+        icon = "__Furnitorio_updated__/graphics/computerdesk1x3/icon.png",
         icon_size = 128,
         icon_scale = .5,
       },
@@ -85,7 +85,7 @@ data:extend({
     name = "firehydrant",
     icons = {
       {
-        icon = "__Furnitorio__/graphics/firehydrant/icon.png",
+        icon = "__Furnitorio_updated__/graphics/firehydrant/icon.png",
         icon_size = 128,
         icon_scale = .5,
       },
@@ -100,7 +100,7 @@ data:extend({
     name = "trafficcone",
     icons = {
       {
-        icon = "__Furnitorio__/graphics/trafficcone/icon.png",
+        icon = "__Furnitorio_updated__/graphics/trafficcone/icon.png",
         icon_size = 128,
         icon_scale = .5,
       },
@@ -115,7 +115,7 @@ data:extend({
     name = "kitchenfridge",
     icons = {
       {
-        icon = "__Furnitorio__/graphics/kitchenfridge/icon.png",
+        icon = "__Furnitorio_updated__/graphics/kitchenfridge/icon.png",
         icon_size = 128,
         icon_scale = .5,
       },
@@ -130,7 +130,7 @@ data:extend({
     name = "kitchenoven",
     icons = {
       {
-        icon = "__Furnitorio__/graphics/kitchenoven/icon.png",
+        icon = "__Furnitorio_updated__/graphics/kitchenoven/icon.png",
         icon_size = 128,
         icon_scale = .5,
       },
@@ -145,7 +145,7 @@ data:extend({
     name = "wooddecoratedcabinet1x2",
     icons = {
       {
-        icon = "__Furnitorio__/graphics/wooddecoratedcabinet1x2/icon.png",
+        icon = "__Furnitorio_updated__/graphics/wooddecoratedcabinet1x2/icon.png",
         icon_size = 128,
         icon_scale = .5,
       },
@@ -161,7 +161,7 @@ data:extend({
     name = "kitchenstove",
     icons = {
       {
-        icon = "__Furnitorio__/graphics/kitchenstove/icon.png",
+        icon = "__Furnitorio_updated__/graphics/kitchenstove/icon.png",
         icon_size = 128,
         icon_scale = .5,
       },
@@ -177,7 +177,7 @@ data:extend({
     name = "sofa1x1",
     icons = {
       {
-        icon = "__Furnitorio__/graphics/sofa1x1/icon.png",
+        icon = "__Furnitorio_updated__/graphics/sofa1x1/icon.png",
         icon_size = 128,
         icon_scale = .5,
       },
@@ -192,7 +192,7 @@ data:extend({
     name = "woodchair",
     icons = {
       {
-        icon = "__Furnitorio__/graphics/woodchair/icon.png",
+        icon = "__Furnitorio_updated__/graphics/woodchair/icon.png",
         icon_size = 128,
         icon_scale = .5,
       },
@@ -207,7 +207,7 @@ data:extend({
     name = "woodtable2x3",
     icons = {
       {
-        icon = "__Furnitorio__/graphics/woodtable2x3/icon.png",
+        icon = "__Furnitorio_updated__/graphics/woodtable2x3/icon.png",
         icon_size = 128,
         icon_scale = .5,
       },
@@ -222,7 +222,7 @@ data:extend({
     name = "woodtable2x2",
     icons = {
       {
-        icon = "__Furnitorio__/graphics/woodtable2x2/icon.png",
+        icon = "__Furnitorio_updated__/graphics/woodtable2x2/icon.png",
         icon_size = 128,
         icon_scale = .5,
       },
@@ -237,7 +237,7 @@ data:extend({
     name = "woodtable1x1",
     icons = {
       {
-        icon = "__Furnitorio__/graphics/woodtable1x1/icon.png",
+        icon = "__Furnitorio_updated__/graphics/woodtable1x1/icon.png",
         icon_size = 128,
         icon_scale = .5,
       },
@@ -252,7 +252,7 @@ data:extend({
     name = "recordplayer",
     icons = {
       {
-        icon = "__Furnitorio__/graphics/recordplayer/icon.png",
+        icon = "__Furnitorio_updated__/graphics/recordplayer/icon.png",
         icon_size = 128,
         icon_scale = .5,
       },
@@ -267,7 +267,7 @@ data:extend({
     name = "desktop3dprinter",
     icons = {
       {
-        icon = "__Furnitorio__/graphics/desktop3dprinter/icon.png",
+        icon = "__Furnitorio_updated__/graphics/desktop3dprinter/icon.png",
         icon_size = 128,
         icon_scale = .5,
       },
@@ -282,7 +282,7 @@ data:extend({
     name = "easel",
     icons = {
       {
-        icon = "__Furnitorio__/graphics/easel/icon.png",
+        icon = "__Furnitorio_updated__/graphics/easel/icon.png",
         icon_size = 128,
         icon_scale = .5,
       },
@@ -298,7 +298,7 @@ data:extend({
     name = "sofa1x2",
     icons = {
       {
-        icon = "__Furnitorio__/graphics/sofa1x2/icon.png",
+        icon = "__Furnitorio_updated__/graphics/sofa1x2/icon.png",
         icon_size = 128,
         icon_scale = .5,
       },
@@ -313,7 +313,7 @@ data:extend({
     name = "kitchencounter",
     icons = {
       {
-        icon = "__Furnitorio__/graphics/kitchencounter/icon.png",
+        icon = "__Furnitorio_updated__/graphics/kitchencounter/icon.png",
         icon_size = 128,
         icon_scale = .5,
       },
@@ -328,7 +328,7 @@ data:extend({
     name = "pallet",
     icons = {
       {
-        icon = "__Furnitorio__/graphics/pallet/icon.png",
+        icon = "__Furnitorio_updated__/graphics/pallet/icon.png",
         icon_size = 128,
         icon_scale = .5,
       },
@@ -343,7 +343,7 @@ data:extend({
     name = "palletbarrels",
     icons = {
       {
-        icon = "__Furnitorio__/graphics/palletbarrels/icon.png",
+        icon = "__Furnitorio_updated__/graphics/palletbarrels/icon.png",
         icon_size = 128,
         icon_scale = .5,
       },
@@ -359,7 +359,7 @@ data:extend({
     name = "kitchencounterdrying",
     icons = {
       {
-        icon = "__Furnitorio__/graphics/kitchencounterdrying/icon.png",
+        icon = "__Furnitorio_updated__/graphics/kitchencounterdrying/icon.png",
         icon_size = 128,
         icon_scale = .5,
       },
@@ -374,7 +374,7 @@ data:extend({
     name = "kitchencountersink",
     icons = {
       {
-        icon = "__Furnitorio__/graphics/kitchencountersink/icon.png",
+        icon = "__Furnitorio_updated__/graphics/kitchencountersink/icon.png",
         icon_size = 128,
         icon_scale = .5,
       },
@@ -389,7 +389,7 @@ data:extend({
     name = "kitchencountersinkdirty",
     icons = {
       {
-        icon = "__Furnitorio__/graphics/kitchencountersinkdirty/icon.png",
+        icon = "__Furnitorio_updated__/graphics/kitchencountersinkdirty/icon.png",
         icon_size = 128,
         icon_scale = .5,
       },
@@ -405,7 +405,7 @@ data:extend({
     name = "crushbarrier",
     icons = {
       {
-        icon = "__Furnitorio__/graphics/crushbarrier/icon.png",
+        icon = "__Furnitorio_updated__/graphics/crushbarrier/icon.png",
         icon_size = 128,
         icon_scale = .5,
       },
@@ -421,7 +421,7 @@ data:extend({
     name = "kitchensink",
     icons = {
       {
-        icon = "__Furnitorio__/graphics/kitchensink/icon.png",
+        icon = "__Furnitorio_updated__/graphics/kitchensink/icon.png",
         icon_size = 128,
         icon_scale = .5,
       },
@@ -437,7 +437,7 @@ data:extend({
     name = "fireextinguisher",
     icons = {
       {
-        icon = "__Furnitorio__/graphics/fireextinguisher/icon.png",
+        icon = "__Furnitorio_updated__/graphics/fireextinguisher/icon.png",
         icon_size = 128,
         icon_scale = .5,
       },
@@ -452,7 +452,7 @@ data:extend({
     name = "workdesk",
     icons = {
       {
-        icon = "__Furnitorio__/graphics/workdesk/icon.png",
+        icon = "__Furnitorio_updated__/graphics/workdesk/icon.png",
         icon_size = 128,
         icon_scale = .5,
       },
@@ -467,7 +467,7 @@ data:extend({
     name = "officechair",
     icons = {
       {
-        icon = "__Furnitorio__/graphics/officechair/icon.png",
+        icon = "__Furnitorio_updated__/graphics/officechair/icon.png",
         icon_size = 128,
         icon_scale = .5,
       },
@@ -483,7 +483,7 @@ data:extend({
     name = "pooltable2x3",
     icons = {
       {
-        icon = "__Furnitorio__/graphics/pooltable2x3/icon.png",
+        icon = "__Furnitorio_updated__/graphics/pooltable2x3/icon.png",
         icon_size = 128,
         icon_scale = .5,
       },
@@ -498,7 +498,7 @@ data:extend({
     name = "poolcues",
     icons = {
       {
-        icon = "__Furnitorio__/graphics/poolcues/icon.png",
+        icon = "__Furnitorio_updated__/graphics/poolcues/icon.png",
         icon_size = 128,
         icon_scale = .5,
       },
@@ -513,7 +513,7 @@ data:extend({
     name = "floorbot",
     icons = {
       {
-        icon = "__Furnitorio__/graphics/floorbot/icon.png",
+        icon = "__Furnitorio_updated__/graphics/floorbot/icon.png",
         icon_size = 128,
         icon_scale = .5,
       },

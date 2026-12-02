@@ -8,7 +8,7 @@ data:extend({
   type = "assembling-machine",
   bottleneck_ignore = true,
   name = "bed1x2",
-  icon = "__Furnitorio__/graphics/bed1x2/icon.png",
+  icon = "__Furnitorio_updated__/graphics/bed1x2/icon.png",
   icon_size = 128,
   icon_scale = .5,
   flags = {"placeable-neutral", "placeable-player", "player-creation"},
@@ -32,7 +32,7 @@ data:extend({
     {
       layers = {
         {
-          filename = "__Furnitorio__/graphics/bed1x2/spritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/bed1x2/spritesheet.png",
           priority = "extra-high",
           width = 280,
           height = 249,
@@ -42,7 +42,7 @@ data:extend({
         },
      -- Shadow layer
         {
-          filename = "__Furnitorio__/graphics/bed1x2/shadowspritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/bed1x2/shadowspritesheet.png",
           priority = "high",
           width = 326,
           height = 245,
@@ -61,7 +61,7 @@ data:extend({
   type = "assembling-machine",
   bottleneck_ignore = true,
   name = "bed2x2",
-  icon = "__Furnitorio__/graphics/bed2x2/icon.png",
+  icon = "__Furnitorio_updated__/graphics/bed2x2/icon.png",
   icon_size = 128,
   icon_scale = .5,
   flags = {"placeable-neutral", "placeable-player", "player-creation"},
@@ -85,7 +85,7 @@ data:extend({
     {
       layers = {
         {
-          filename = "__Furnitorio__/graphics/bed2x2/spritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/bed2x2/spritesheet.png",
           priority = "extra-high",
           width = 282,
           height = 250,
@@ -95,7 +95,7 @@ data:extend({
         },
      -- Shadow layer
         {
-          filename = "__Furnitorio__/graphics/bed2x2/shadowspritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/bed2x2/shadowspritesheet.png",
           priority = "high",
           width = 330,
           height = 246,
@@ -114,7 +114,7 @@ data:extend({
   type = "assembling-machine",
   bottleneck_ignore = true,
   name = "bookshelf",
-  icon = "__Furnitorio__/graphics/bookshelf/icon.png",
+  icon = "__Furnitorio_updated__/graphics/bookshelf/icon.png",
   icon_size = 128,
   icon_scale = .5,
   flags = {"placeable-neutral", "placeable-player", "player-creation"},
@@ -138,7 +138,7 @@ data:extend({
     {
       layers = {
         {
-          filename = "__Furnitorio__/graphics/bookshelf/spritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/bookshelf/spritesheet.png",
           priority = "extra-high",
           width = 156,
           height = 242,
@@ -149,7 +149,7 @@ data:extend({
         },
      -- Shadow layer
         {
-          filename = "__Furnitorio__/graphics/bookshelf/shadowspritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/bookshelf/shadowspritesheet.png",
           priority = "high",
           width = 296,
           height = 246,
@@ -169,7 +169,7 @@ data:extend({
   type = "assembling-machine",
   bottleneck_ignore = true,
   name = "computerdesk1x2",
-  icon = "__Furnitorio__/graphics/computerdesk1x2/icon.png",
+  icon = "__Furnitorio_updated__/graphics/computerdesk1x2/icon.png",
   icon_size = 128,
   icon_scale = .5,
   flags = {"placeable-neutral", "placeable-player", "player-creation"},
@@ -193,7 +193,7 @@ data:extend({
     {
       layers = {
         {
-          filename = "__Furnitorio__/graphics/computerdesk1x2/spritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/computerdesk1x2/spritesheet.png",
           priority = "extra-high",
           width = 270,
           height = 297,
@@ -204,7 +204,7 @@ data:extend({
         },
      -- Shadow layer
         {
-          filename = "__Furnitorio__/graphics/computerdesk1x2/shadowspritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/computerdesk1x2/shadowspritesheet.png",
           priority = "high",
           width = 370,
           height = 296,
@@ -223,7 +223,7 @@ data:extend({
   type = "assembling-machine",
   bottleneck_ignore = true,
   name = "wooddecoratedcabinet1x2",
-  icon = "__Furnitorio__/graphics/wooddecoratedcabinet1x2/icon.png",
+  icon = "__Furnitorio_updated__/graphics/wooddecoratedcabinet1x2/icon.png",
   icon_size = 128,
   icon_scale = .5,
   flags = {"placeable-neutral", "placeable-player", "player-creation"},
@@ -247,7 +247,7 @@ data:extend({
     {
       layers = {
         {
-          filename = "__Furnitorio__/graphics/wooddecoratedcabinet1x2/spritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/wooddecoratedcabinet1x2/spritesheet.png",
           priority = "extra-high",
           width = 175,
           height = 214,
@@ -258,7 +258,7 @@ data:extend({
         },
      -- Shadow layer
         {
-          filename = "__Furnitorio__/graphics/wooddecoratedcabinet1x2/shadowspritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/wooddecoratedcabinet1x2/shadowspritesheet.png",
           priority = "high",
           width = 278,
           height = 220,
@@ -277,7 +277,7 @@ data:extend({
   type = "assembling-machine",
   bottleneck_ignore = true,
   name = "workdesk",
-  icon = "__Furnitorio__/graphics/workdesk/icon.png",
+  icon = "__Furnitorio_updated__/graphics/workdesk/icon.png",
   icon_size = 128,
   icon_scale = .5,
   flags = {"placeable-neutral", "placeable-player", "player-creation"},
@@ -301,7 +301,7 @@ data:extend({
     {
       layers = {
         {
-          filename = "__Furnitorio__/graphics/workdesk/spritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/workdesk/spritesheet.png",
           priority = "extra-high",
           width = 270,
           height = 246,
@@ -312,7 +312,7 @@ data:extend({
         },
      -- Shadow layer
         {
-          filename = "__Furnitorio__/graphics/workdesk/shadowspritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/workdesk/shadowspritesheet.png",
           priority = "high",
           width = 326,
           height = 245,
@@ -332,7 +332,7 @@ data:extend({
   type = "assembling-machine",
   bottleneck_ignore = true,
   name = "recordplayer",
-  icon = "__Furnitorio__/graphics/recordplayer/icon.png",
+  icon = "__Furnitorio_updated__/graphics/recordplayer/icon.png",
   icon_size = 128,
   icon_scale = .5,
   flags = {"placeable-neutral", "placeable-player", "player-creation"},
@@ -356,7 +356,7 @@ data:extend({
     {
       layers = {
         {
-          filename = "__Furnitorio__/graphics/recordplayer/spritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/recordplayer/spritesheet.png",
           priority = "extra-high",
           width = 270,
           height = 251,
@@ -367,7 +367,7 @@ data:extend({
         },
      -- Shadow layer
         {
-          filename = "__Furnitorio__/graphics/recordplayer/shadowspritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/recordplayer/shadowspritesheet.png",
           priority = "high",
           width = 327,
           height = 251,
@@ -386,7 +386,7 @@ data:extend({
   type = "assembling-machine",
   bottleneck_ignore = true,
   name = "desktop3dprinter",
-  icon = "__Furnitorio__/graphics/desktop3dprinter/icon.png",
+  icon = "__Furnitorio_updated__/graphics/desktop3dprinter/icon.png",
   icon_size = 128,
   icon_scale = .5,
   flags = {"placeable-neutral", "placeable-player", "player-creation"},
@@ -410,7 +410,7 @@ data:extend({
     {
       layers = {
         {
-          filename = "__Furnitorio__/graphics/desktop3dprinter/spritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/desktop3dprinter/spritesheet.png",
           priority = "extra-high",
           width = 270,
           height = 280,
@@ -421,7 +421,7 @@ data:extend({
         },
      -- Shadow layer
         {
-          filename = "__Furnitorio__/graphics/desktop3dprinter/shadowspritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/desktop3dprinter/shadowspritesheet.png",
           priority = "high",
           width = 363,
           height = 279,
@@ -440,7 +440,7 @@ data:extend({
   type = "assembling-machine",
   bottleneck_ignore = true,
   name = "easel",
-  icon = "__Furnitorio__/graphics/easel/icon.png",
+  icon = "__Furnitorio_updated__/graphics/easel/icon.png",
   icon_size = 128,
   icon_scale = .5,
   flags = {"placeable-neutral", "placeable-player", "player-creation"},
@@ -464,7 +464,7 @@ data:extend({
     {
       layers = {
         {
-          filename = "__Furnitorio__/graphics/easel/spritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/easel/spritesheet.png",
           priority = "extra-high",
           width = 205,
           height = 324,
@@ -475,7 +475,7 @@ data:extend({
         },
      -- Shadow layer
         {
-          filename = "__Furnitorio__/graphics/easel/shadowspritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/easel/shadowspritesheet.png",
           priority = "high",
           width = 350,
           height = 319,
@@ -495,7 +495,7 @@ data:extend({
   type = "assembling-machine",
   bottleneck_ignore = true,
   name = "computerdesk1x3",
-  icon = "__Furnitorio__/graphics/computerdesk1x3/icon.png",
+  icon = "__Furnitorio_updated__/graphics/computerdesk1x3/icon.png",
   icon_size = 128,
   icon_scale = .5,
   flags = {"placeable-neutral", "placeable-player", "player-creation"},
@@ -519,7 +519,7 @@ data:extend({
     {
       layers = {
         {
-          filename = "__Furnitorio__/graphics/computerdesk1x3/spritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/computerdesk1x3/spritesheet.png",
           priority = "extra-high",
           width = 356,
           height = 370,
@@ -530,7 +530,7 @@ data:extend({
         },
      -- Shadow layer
         {
-          filename = "__Furnitorio__/graphics/computerdesk1x3/shadowspritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/computerdesk1x3/shadowspritesheet.png",
           priority = "high",
           width = 427,
           height = 370,
@@ -550,7 +550,7 @@ data:extend({
   type = "assembling-machine",
   bottleneck_ignore = true,
   name = "firehydrant",
-  icon = "__Furnitorio__/graphics/firehydrant/icon.png",
+  icon = "__Furnitorio_updated__/graphics/firehydrant/icon.png",
   icon_size = 128,
   icon_scale = .5,
   flags = {"placeable-neutral", "placeable-player", "player-creation"},
@@ -574,7 +574,7 @@ data:extend({
     {
       layers = {
         {
-          filename = "__Furnitorio__/graphics/firehydrant/spritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/firehydrant/spritesheet.png",
           priority = "extra-high",
           width = 152,
           height = 190,
@@ -584,7 +584,7 @@ data:extend({
         },
      -- Shadow layer
         {
-          filename = "__Furnitorio__/graphics/firehydrant/shadowspritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/firehydrant/shadowspritesheet.png",
           priority = "high",
           width = 271,
           height = 221,
@@ -603,7 +603,7 @@ data:extend({
   type = "assembling-machine",
   bottleneck_ignore = true,
   name = "trafficcone",
-  icon = "__Furnitorio__/graphics/trafficcone/icon.png",
+  icon = "__Furnitorio_updated__/graphics/trafficcone/icon.png",
   icon_size = 128,
   icon_scale = .5,
   flags = {"placeable-neutral", "placeable-player", "player-creation"},
@@ -627,7 +627,7 @@ data:extend({
     {
       layers = {
         {
-          filename = "__Furnitorio__/graphics/trafficcone/spritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/trafficcone/spritesheet.png",
           priority = "extra-high",
           width = 190,
           height = 233,
@@ -637,7 +637,7 @@ data:extend({
         },
      -- Shadow layer
         {
-          filename = "__Furnitorio__/graphics/trafficcone/shadowspritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/trafficcone/shadowspritesheet.png",
           priority = "high",
           width = 281,
           height = 227,
@@ -656,7 +656,7 @@ data:extend({
   type = "assembling-machine",
   bottleneck_ignore = true,
   name = "crushbarrier",
-  icon = "__Furnitorio__/graphics/crushbarrier/icon.png",
+  icon = "__Furnitorio_updated__/graphics/crushbarrier/icon.png",
   icon_size = 128,
   icon_scale = .5,
   flags = {"placeable-neutral", "placeable-player", "player-creation"},
@@ -680,7 +680,7 @@ data:extend({
     {
       layers = {
         {
-          filename = "__Furnitorio__/graphics/crushbarrier/spritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/crushbarrier/spritesheet.png",
           priority = "extra-high",
           width = 128,
           height = 192,
@@ -690,7 +690,7 @@ data:extend({
         },
      -- Shadow layer
         {
-          filename = "__Furnitorio__/graphics/crushbarrier/shadowspritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/crushbarrier/shadowspritesheet.png",
           priority = "high",
           width = 128,
           height = 128,
@@ -710,7 +710,7 @@ data:extend({
   type = "assembling-machine",
   bottleneck_ignore = true,
   name = "kitchenfridge",
-  icon = "__Furnitorio__/graphics/kitchenfridge/icon.png",
+  icon = "__Furnitorio_updated__/graphics/kitchenfridge/icon.png",
   icon_size = 128,
   icon_scale = .5,
   flags = {"placeable-neutral", "placeable-player", "player-creation"},
@@ -734,7 +734,7 @@ data:extend({
     {
       layers = {
         {
-          filename = "__Furnitorio__/graphics/kitchenfridge/spritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/kitchenfridge/spritesheet.png",
           priority = "extra-high",
           width = 200,
           height = 273,
@@ -745,7 +745,7 @@ data:extend({
         },
      -- Shadow layer
         {
-          filename = "__Furnitorio__/graphics/kitchenfridge/shadowspritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/kitchenfridge/shadowspritesheet.png",
           priority = "high",
           width = 360,
           height = 290,
@@ -763,7 +763,7 @@ data:extend({
 {
   type = "car",
   name = "sofa1x1",
-  icon = "__Furnitorio__/graphics/sofa1x1/icon.png",
+  icon = "__Furnitorio_updated__/graphics/sofa1x1/icon.png",
   icon_size = 128,
   icon_scale = .5,
   flags = {"placeable-neutral", "placeable-player", "player-creation", "placeable-off-grid"},
@@ -779,7 +779,9 @@ data:extend({
     emissions_per_minute = { pollution = 0 },
   },
   effectivity = 0.8,
-  braking_power = "1kW",
+  --braking_power = "1kW",
+  braking_force = 1,
+  friction_force = 1,
   inventory_size = 0,
   consumption = "1.5kW",
   terrain_friction_modifier = 0.2,
@@ -794,7 +796,7 @@ data:extend({
   animation = {
       layers = {
         {
-          filename = "__Furnitorio__/graphics/sofa1x1/spritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/sofa1x1/spritesheet.png",
           priority = "low",
           width = 215,
           height = 204,
@@ -805,7 +807,7 @@ data:extend({
           scale = 0.2,
         },
         {
-          filename = "__Furnitorio__/graphics/sofa1x1/tintsheet.png",
+          filename = "__Furnitorio_updated__/graphics/sofa1x1/tintsheet.png",
           priority = "low",
           width = 215,
           height = 204,
@@ -818,7 +820,7 @@ data:extend({
         },
      -- Shadow layer
         {
-          filename = "__Furnitorio__/graphics/sofa1x1/shadowspritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/sofa1x1/shadowspritesheet.png",
           priority = "high",
           width = 263,
           height = 143,
@@ -836,7 +838,7 @@ data:extend({
 {
   type = "car",
   name = "woodchair",
-  icon = "__Furnitorio__/graphics/woodchair/icon.png",
+  icon = "__Furnitorio_updated__/graphics/woodchair/icon.png",
   icon_size = 128,
   icon_scale = .5,
   flags = {"placeable-neutral", "placeable-player", "player-creation", "placeable-off-grid"},
@@ -852,7 +854,9 @@ data:extend({
     emissions_per_minute = { pollution = 0 },
   },
   effectivity = 0.8,
-  braking_power = "1kW",
+  --braking_power = "1kW",
+  braking_force = 1,
+  friction_force = 1,
   inventory_size = 0,
   consumption = "1.5kW",
   terrain_friction_modifier = 0.2,
@@ -867,7 +871,7 @@ data:extend({
   animation = {
       layers = {
         {
-          filename = "__Furnitorio__/graphics/woodchair/spritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/woodchair/spritesheet.png",
           priority = "low",
           width = 96,
           height = 141,
@@ -878,7 +882,7 @@ data:extend({
           scale = 0.28,
         },
         {
-          filename = "__Furnitorio__/graphics/woodchair/tintsheet.png",
+          filename = "__Furnitorio_updated__/graphics/woodchair/tintsheet.png",
           priority = "low",
           width = 96,
           height = 141,
@@ -891,7 +895,7 @@ data:extend({
         },
      -- Shadow layer
         {
-          filename = "__Furnitorio__/graphics/woodchair/shadowspritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/woodchair/shadowspritesheet.png",
           priority = "high",
           width = 170,
           height = 69,
@@ -910,7 +914,7 @@ data:extend({
 {
   type = "car",
   name = "officechair",
-  icon = "__Furnitorio__/graphics/officechair/icon.png",
+  icon = "__Furnitorio_updated__/graphics/officechair/icon.png",
   icon_size = 128,
   icon_scale = .5,
   flags = {"placeable-neutral", "placeable-player", "player-creation", "placeable-off-grid"},
@@ -926,7 +930,9 @@ data:extend({
     emissions_per_minute = { pollution = 0 },
   },
   effectivity = 0.8,
-  braking_power = "1kW",
+  --braking_power = "1kW",
+  braking_force = 1,
+  friction_force = 1,
   inventory_size = 0,
   consumption = "1.5kW",
   terrain_friction_modifier = 0.2,
@@ -941,7 +947,7 @@ data:extend({
   animation = {
       layers = {
         {
-          filename = "__Furnitorio__/graphics/officechair/spritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/officechair/spritesheet.png",
           priority = "low",
           width = 92,
           height = 133,
@@ -952,7 +958,7 @@ data:extend({
           scale = 0.28,
         },
         {
-          filename = "__Furnitorio__/graphics/officechair/tintsheet.png",
+          filename = "__Furnitorio_updated__/graphics/officechair/tintsheet.png",
           priority = "low",
           width = 92,
           height = 133,
@@ -965,7 +971,7 @@ data:extend({
         },
      -- Shadow layer
         {
-          filename = "__Furnitorio__/graphics/officechair/shadowspritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/officechair/shadowspritesheet.png",
           priority = "high",
           width = 159,
           height = 62,
@@ -986,7 +992,7 @@ data:extend({
   type = "assembling-machine",
   bottleneck_ignore = true,
   name = "woodtable2x3",
-  icon = "__Furnitorio__/graphics/woodtable2x3/icon.png",
+  icon = "__Furnitorio_updated__/graphics/woodtable2x3/icon.png",
   icon_size = 128,
   icon_scale = .5,
   flags = {"placeable-neutral", "placeable-player", "player-creation"},
@@ -1010,7 +1016,7 @@ data:extend({
     {
       layers = {
         {
-          filename = "__Furnitorio__/graphics/woodtable2x3/spritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/woodtable2x3/spritesheet.png",
           priority = "extra-high",
           width = 270,
           height = 246,
@@ -1020,7 +1026,7 @@ data:extend({
         },
      -- Shadow layer
         {
-          filename = "__Furnitorio__/graphics/woodtable2x3/shadowspritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/woodtable2x3/shadowspritesheet.png",
           priority = "high",
           width = 326,
           height = 245,
@@ -1039,7 +1045,7 @@ data:extend({
   type = "assembling-machine",
   bottleneck_ignore = true,
   name = "woodtable2x2",
-  icon = "__Furnitorio__/graphics/woodtable2x2/icon.png",
+  icon = "__Furnitorio_updated__/graphics/woodtable2x2/icon.png",
   icon_size = 128,
   icon_scale = .5,
   flags = {"placeable-neutral", "placeable-player", "player-creation"},
@@ -1063,7 +1069,7 @@ data:extend({
     {
       layers = {
         {
-          filename = "__Furnitorio__/graphics/woodtable2x2/spritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/woodtable2x2/spritesheet.png",
           priority = "extra-high",
           width = 185,
           height = 186,
@@ -1073,7 +1079,7 @@ data:extend({
         },
      -- Shadow layer
         {
-          filename = "__Furnitorio__/graphics/woodtable2x2/shadowspritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/woodtable2x2/shadowspritesheet.png",
           priority = "high",
           width = 240,
           height = 185,
@@ -1092,7 +1098,7 @@ data:extend({
   type = "assembling-machine",
   bottleneck_ignore = true,
   name = "woodtable1x1",
-  icon = "__Furnitorio__/graphics/woodtable1x1/icon.png",
+  icon = "__Furnitorio_updated__/graphics/woodtable1x1/icon.png",
   icon_size = 128,
   icon_scale = .5,
   flags = {"placeable-neutral", "placeable-player", "player-creation"},
@@ -1116,7 +1122,7 @@ data:extend({
     {
       layers = {
         {
-          filename = "__Furnitorio__/graphics/woodtable1x1/spritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/woodtable1x1/spritesheet.png",
           priority = "extra-high",
           width = 100,
           height = 125,
@@ -1126,7 +1132,7 @@ data:extend({
         },
      -- Shadow layer
         {
-          filename = "__Furnitorio__/graphics/woodtable1x1/shadowspritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/woodtable1x1/shadowspritesheet.png",
           priority = "high",
           width = 155,
           height = 125,
@@ -1145,7 +1151,7 @@ data:extend({
 {
   type = "car",
   name = "sofa1x2",
-  icon = "__Furnitorio__/graphics/sofa1x2/icon.png",
+  icon = "__Furnitorio_updated__/graphics/sofa1x2/icon.png",
   icon_size = 128,
   icon_scale = .5,
   flags = {"placeable-neutral", "placeable-player", "player-creation", "placeable-off-grid"},
@@ -1161,7 +1167,9 @@ data:extend({
     emissions_per_minute = { pollution = 0 },
   },
   effectivity = 0.8,
-  braking_power = "1kW",
+  --braking_power = "1kW",
+  braking_force = 1,
+  friction_force = 1,
   inventory_size = 0,
   consumption = "1.5kW",
   terrain_friction_modifier = 0.2,
@@ -1176,7 +1184,7 @@ data:extend({
   animation = {
       layers = {
         {
-          filename = "__Furnitorio__/graphics/sofa1x2/spritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/sofa1x2/spritesheet.png",
           priority = "low",
           width = 302,
           height = 266,
@@ -1187,7 +1195,7 @@ data:extend({
           scale = 0.2,
         },
         {
-          filename = "__Furnitorio__/graphics/sofa1x2/tintsheet.png",
+          filename = "__Furnitorio_updated__/graphics/sofa1x2/tintsheet.png",
           priority = "low",
           width = 302,
           height = 266,
@@ -1200,7 +1208,7 @@ data:extend({
         },
      -- Shadow layer
         {
-          filename = "__Furnitorio__/graphics/sofa1x2/shadowspritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/sofa1x2/shadowspritesheet.png",
           priority = "high",
           width = 351,
           height = 262,
@@ -1220,7 +1228,7 @@ data:extend({
   type = "assembling-machine",
   bottleneck_ignore = true,
   name = "kitchensink",
-  icon = "__Furnitorio__/graphics/kitchensink/icon.png",
+  icon = "__Furnitorio_updated__/graphics/kitchensink/icon.png",
   icon_size = 128,
   icon_scale = .5,
   flags = {"placeable-neutral", "placeable-player", "player-creation"},
@@ -1244,7 +1252,7 @@ data:extend({
     {
       layers = {
         {
-          filename = "__Furnitorio__/graphics/kitchensink/spritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/kitchensink/spritesheet.png",
           priority = "extra-high",
           width = 266,
           height = 245,
@@ -1255,7 +1263,7 @@ data:extend({
         },
      -- Shadow layer
         {
-          filename = "__Furnitorio__/graphics/kitchensink/shadowspritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/kitchensink/shadowspritesheet.png",
           priority = "high",
           width = 327,
           height = 248,
@@ -1275,7 +1283,7 @@ data:extend({
   type = "assembling-machine",
   bottleneck_ignore = true,
   name = "kitchenstove",
-  icon = "__Furnitorio__/graphics/kitchenstove/icon.png",
+  icon = "__Furnitorio_updated__/graphics/kitchenstove/icon.png",
   icon_size = 128,
   icon_scale = .5,
   flags = {"placeable-neutral", "placeable-player", "player-creation"},
@@ -1299,7 +1307,7 @@ data:extend({
     {
       layers = {
         {
-          filename = "__Furnitorio__/graphics/kitchenstove/spritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/kitchenstove/spritesheet.png",
           priority = "extra-high",
           width = 205,
           height = 193,
@@ -1309,7 +1317,7 @@ data:extend({
         },
      -- Shadow layer
         {
-          filename = "__Furnitorio__/graphics/kitchenstove/shadowspritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/kitchenstove/shadowspritesheet.png",
           priority = "high",
           width = 264,
           height = 201,
@@ -1328,7 +1336,7 @@ data:extend({
   type = "assembling-machine",
   bottleneck_ignore = true,
   name = "kitchenoven",
-  icon = "__Furnitorio__/graphics/kitchenoven/icon.png",
+  icon = "__Furnitorio_updated__/graphics/kitchenoven/icon.png",
   icon_size = 128,
   icon_scale = .5,
   flags = {"placeable-neutral", "placeable-player", "player-creation"},
@@ -1352,7 +1360,7 @@ data:extend({
     {
       layers = {
         {
-          filename = "__Furnitorio__/graphics/kitchenoven/spritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/kitchenoven/spritesheet.png",
           priority = "extra-high",
           width = 210,
           height = 249,
@@ -1362,7 +1370,7 @@ data:extend({
         },
      -- Shadow layer
         {
-          filename = "__Furnitorio__/graphics/kitchenoven/shadowspritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/kitchenoven/shadowspritesheet.png",
           priority = "high",
           width = 336,
           height = 266,
@@ -1382,7 +1390,7 @@ data:extend({
   type = "assembling-machine",
   bottleneck_ignore = true,
   name = "kitchencounter",
-  icon = "__Furnitorio__/graphics/kitchencounter/large/icon.png",
+  icon = "__Furnitorio_updated__/graphics/kitchencounter/large/icon.png",
   icon_size = 128,
   icon_scale = .5,
   flags = {"placeable-neutral", "placeable-player", "player-creation"},
@@ -1406,7 +1414,7 @@ data:extend({
     {
       layers = {
         {
-          filename = "__Furnitorio__/graphics/kitchencounter/large/spritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/kitchencounter/large/spritesheet.png",
           priority = "extra-high",
           width = 194,
           height = 190,
@@ -1416,7 +1424,7 @@ data:extend({
         },
      -- Shadow layer
         {
-          filename = "__Furnitorio__/graphics/kitchencounter/large/shadowspritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/kitchencounter/large/shadowspritesheet.png",
           priority = "high",
           width = 245,
           height = 187,
@@ -1435,7 +1443,7 @@ data:extend({
   type = "assembling-machine",
   bottleneck_ignore = true,
   name = "kitchencounterdrying",
-  icon = "__Furnitorio__/graphics/kitchencounterdrying/large/icon.png",
+  icon = "__Furnitorio_updated__/graphics/kitchencounterdrying/large/icon.png",
   icon_size = 128,
   icon_scale = .5,
   flags = {"placeable-neutral", "placeable-player", "player-creation"},
@@ -1459,7 +1467,7 @@ data:extend({
     {
       layers = {
         {
-          filename = "__Furnitorio__/graphics/kitchencounterdrying/large/spritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/kitchencounterdrying/large/spritesheet.png",
           priority = "extra-high",
           width = 194,
           height = 190,
@@ -1469,7 +1477,7 @@ data:extend({
         },
      -- Shadow layer
         {
-          filename = "__Furnitorio__/graphics/kitchencounterdrying/large/shadowspritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/kitchencounterdrying/large/shadowspritesheet.png",
           priority = "high",
           width = 245,
           height = 187,
@@ -1489,7 +1497,7 @@ data:extend({
   type = "assembling-machine",
   bottleneck_ignore = true,
   name = "kitchencountersink",
-  icon = "__Furnitorio__/graphics/kitchencountersink/large/icon.png",
+  icon = "__Furnitorio_updated__/graphics/kitchencountersink/large/icon.png",
   icon_size = 128,
   icon_scale = .5,
   flags = {"placeable-neutral", "placeable-player", "player-creation"},
@@ -1513,7 +1521,7 @@ data:extend({
     {
       layers = {
         {
-          filename = "__Furnitorio__/graphics/kitchencountersink/large/spritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/kitchencountersink/large/spritesheet.png",
           priority = "extra-high",
           width = 194,
           height = 190,
@@ -1523,7 +1531,7 @@ data:extend({
         },
      -- Shadow layer
         {
-          filename = "__Furnitorio__/graphics/kitchencountersink/large/shadowspritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/kitchencountersink/large/shadowspritesheet.png",
           priority = "high",
           width = 245,
           height = 187,
@@ -1542,7 +1550,7 @@ data:extend({
   type = "assembling-machine",
   bottleneck_ignore = true,
   name = "kitchencountersinkdirty",
-  icon = "__Furnitorio__/graphics/kitchencountersinkdirty/large/icon.png",
+  icon = "__Furnitorio_updated__/graphics/kitchencountersinkdirty/large/icon.png",
   icon_size = 128,
   icon_scale = .5,
   flags = {"placeable-neutral", "placeable-player", "player-creation"},
@@ -1566,7 +1574,7 @@ data:extend({
     {
       layers = {
         {
-          filename = "__Furnitorio__/graphics/kitchencountersinkdirty/large/spritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/kitchencountersinkdirty/large/spritesheet.png",
           priority = "extra-high",
           width = 194,
           height = 190,
@@ -1576,7 +1584,7 @@ data:extend({
         },
      -- Shadow layer
         {
-          filename = "__Furnitorio__/graphics/kitchencountersinkdirty/large/shadowspritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/kitchencountersinkdirty/large/shadowspritesheet.png",
           priority = "high",
           width = 245,
           height = 187,
@@ -1596,7 +1604,7 @@ data:extend({
   type = "assembling-machine",
   bottleneck_ignore = true,
   name = "fireextinguisher",
-  icon = "__Furnitorio__/graphics/fireextinguisher/icon.png",
+  icon = "__Furnitorio_updated__/graphics/fireextinguisher/icon.png",
   icon_size = 128,
   icon_scale = .5,
   flags = {"placeable-neutral", "placeable-player", "player-creation"},
@@ -1620,7 +1628,7 @@ data:extend({
     {
       layers = {
         {
-          filename = "__Furnitorio__/graphics/fireextinguisher/spritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/fireextinguisher/spritesheet.png",
           priority = "extra-high",
           width = 131,
           height = 273,
@@ -1630,7 +1638,7 @@ data:extend({
         },
      -- Shadow layer
         {
-          filename = "__Furnitorio__/graphics/fireextinguisher/shadowspritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/fireextinguisher/shadowspritesheet.png",
           priority = "high",
           width = 327,
           height = 290,
@@ -1649,7 +1657,7 @@ data:extend({
   type = "assembling-machine",
   bottleneck_ignore = true,
   name = "pallet",
-  icon = "__Furnitorio__/graphics/pallet/icon.png",
+  icon = "__Furnitorio_updated__/graphics/pallet/icon.png",
   icon_size = 128,
   icon_scale = .5,
   flags = {"placeable-neutral", "placeable-player", "player-creation"},
@@ -1673,7 +1681,7 @@ data:extend({
     {
       layers = {
         {
-          filename = "__Furnitorio__/graphics/pallet/spritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/pallet/spritesheet.png",
           priority = "extra-high",
           width = 194,
           height = 160,
@@ -1683,7 +1691,7 @@ data:extend({
         },
      -- Shadow layer
         {
-          filename = "__Furnitorio__/graphics/pallet/shadowspritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/pallet/shadowspritesheet.png",
           priority = "high",
           width = 207,
           height = 154,
@@ -1702,7 +1710,7 @@ data:extend({
   type = "assembling-machine",
   bottleneck_ignore = true,
   name = "palletbarrels",
-  icon = "__Furnitorio__/graphics/palletbarrels/icon.png",
+  icon = "__Furnitorio_updated__/graphics/palletbarrels/icon.png",
   icon_size = 128,
   icon_scale = .5,
   flags = {"placeable-neutral", "placeable-player", "player-creation"},
@@ -1726,7 +1734,7 @@ data:extend({
     {
       layers = {
         {
-          filename = "__Furnitorio__/graphics/palletbarrels/spritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/palletbarrels/spritesheet.png",
           priority = "extra-high",
           width = 194,
           height = 219,
@@ -1736,7 +1744,7 @@ data:extend({
         },
      -- Shadow layer
         {
-          filename = "__Furnitorio__/graphics/palletbarrels/shadowspritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/palletbarrels/shadowspritesheet.png",
           priority = "high",
           width = 275,
           height = 217,
@@ -1756,7 +1764,7 @@ data:extend({
   type = "assembling-machine",
   bottleneck_ignore = true,
   name = "pooltable2x3",
-  icon = "__Furnitorio__/graphics/pooltable2x3/icon.png",
+  icon = "__Furnitorio_updated__/graphics/pooltable2x3/icon.png",
   icon_size = 128,
   icon_scale = .5,
   flags = {"placeable-neutral", "placeable-player", "player-creation"},
@@ -1780,7 +1788,7 @@ data:extend({
     {
       layers = {
         {
-          filename = "__Furnitorio__/graphics/pooltable2x3/spritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/pooltable2x3/spritesheet.png",
           priority = "extra-high",
           width = 270,
           height = 246,
@@ -1790,7 +1798,7 @@ data:extend({
         },
      -- Shadow layer
         {
-          filename = "__Furnitorio__/graphics/pooltable2x3/shadowspritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/pooltable2x3/shadowspritesheet.png",
           priority = "high",
           width = 326,
           height = 246,
@@ -1809,7 +1817,7 @@ data:extend({
   type = "assembling-machine",
   bottleneck_ignore = true,
   name = "poolcues",
-  icon = "__Furnitorio__/graphics/poolcues/icon.png",
+  icon = "__Furnitorio_updated__/graphics/poolcues/icon.png",
   icon_size = 128,
   icon_scale = .5,
   flags = {"placeable-neutral", "placeable-player", "player-creation"},
@@ -1833,7 +1841,7 @@ data:extend({
     {
       layers = {
         {
-          filename = "__Furnitorio__/graphics/poolcues/spritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/poolcues/spritesheet.png",
           priority = "extra-high",
           width = 126,
           height = 227,
@@ -1844,7 +1852,7 @@ data:extend({
         },
      -- Shadow layer
         {
-          filename = "__Furnitorio__/graphics/poolcues/shadowspritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/poolcues/shadowspritesheet.png",
           priority = "high",
           width = 272,
           height = 227,
@@ -1862,7 +1870,7 @@ data:extend({
 {
     type = "car",
     name = "floorbot",
-    icon = "__Furnitorio__/graphics/floorbot/icon.png",
+    icon = "__Furnitorio_updated__/graphics/floorbot/icon.png",
     flags = {"placeable-neutral", "player-creation", "placeable-off-grid"},
     minable = {mining_time = 0.5, result = "floorbot"},
     max_health = 200,
@@ -1875,7 +1883,9 @@ data:extend({
     collision_box = {{-0.35, -0.4}, {0.35, 0.4}},
     selection_box = {{-0.35, -0.4}, {0.35, 0.4}},
     effectivity = 0.8,
-    braking_power = "8kW",
+    --braking_power = "8kW",
+  braking_force = 1,
+  friction_force = 1,
     energy_source =
     {
       type = "burner",
@@ -1920,7 +1930,7 @@ data:extend({
     animation = {
       layers = {
         {
-          filename = "__Furnitorio__/graphics/floorbot/large/spritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/floorbot/large/spritesheet.png",
           priority = "low",
           width = 182,
           height = 270,
@@ -1931,7 +1941,7 @@ data:extend({
           scale = 0.2,
         },
         {
-          filename = "__Furnitorio__/graphics/floorbot/large/tintsheet.png",
+          filename = "__Furnitorio_updated__/graphics/floorbot/large/tintsheet.png",
           priority = "low",
           width = 182,
           height = 270,
@@ -1944,7 +1954,7 @@ data:extend({
         },
      -- light layer
         {
-          filename = "__Furnitorio__/graphics/floorbot/large/lightsheet.png",
+          filename = "__Furnitorio_updated__/graphics/floorbot/large/lightsheet.png",
           priority = "high",
           width = 182,
           height = 270,
@@ -1956,7 +1966,7 @@ data:extend({
         },
      -- Shadow layer
         {
-          filename = "__Furnitorio__/graphics/floorbot/large/shadowspritesheet.png",
+          filename = "__Furnitorio_updated__/graphics/floorbot/large/shadowspritesheet.png",
           priority = "high",
           width = 340,
           height = 278,

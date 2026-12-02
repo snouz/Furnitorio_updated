@@ -1,9 +1,11 @@
 {
-  "name": "Furnitorio",
-  "version": "0.1.5",
-  "title": "Furnitorio",
+  "name": "Furnitorio_updated",
+  "version": "0.1.6",
+  "title": "Furnitorio (updated)",
   "author": "Kerb",
   "description": "Adds decorative furniture items to Factorio.",
-  "factorio_version": "2.0",
-  "dependencies": []
+  "factorio_version": "2.1",
+  "dependencies": [
+    "base"
+  ]
 }

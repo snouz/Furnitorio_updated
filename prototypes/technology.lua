@@ -7,7 +7,7 @@ data:extend({
     prerequisites = {"automation"},
     icons = {
       {
-        icon = "__Furnitorio__/graphics/bed1x2/icon.png",
+        icon = "__Furnitorio_updated__/graphics/bed1x2/icon.png",
         icon_size = 128,
       },
     },
@@ -34,7 +34,7 @@ data:extend({
     prerequisites = {"furniture"},
     icons = {
       {
-        icon = "__Furnitorio__/graphics/firehydrant/icon.png",
+        icon = "__Furnitorio_updated__/graphics/firehydrant/icon.png",
         icon_size = 128,
       },
     },
@@ -60,7 +60,7 @@ data:extend({
     prerequisites = {"furniture"},
     icons = {
       {
-        icon = "__Furnitorio__/graphics/kitchenfridge/icon.png",
+        icon = "__Furnitorio_updated__/graphics/kitchenfridge/icon.png",
         icon_size = 128,
       },
     },
@@ -87,7 +87,7 @@ data:extend({
     prerequisites = {"furniture"},
     icons = {
       {
-        icon = "__Furnitorio__/graphics/recordplayer/icon.png",
+        icon = "__Furnitorio_updated__/graphics/recordplayer/icon.png",
         icon_size = 128,
       },
     },
