@@ -1,0 +1,21 @@
+---------------------------------------------------------------------------------------------------
+Version: 0.1.2
+Date: 06. 06. 2022
+  Features:
+    - Added new technologies to research furniture by purpose
+    - Added new desk and table variants
+    - Improved icons
+    - Added Changelog
+---------------------------------------------------------------------------------------------------
+Version: 0.1.1
+Date: 12. 29. 2022
+  Features:
+    - Added more furniture
+  Bugfixes:
+    - Fixed certain entity positioning
+---------------------------------------------------------------------------------------------------
+Version: 0.1.0
+Date: 12. 28. 2024
+  Major Features:
+    - Initial release.
+    - Added base furniture

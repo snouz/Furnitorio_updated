@@ -54,6 +54,7 @@ data:extend({
       {type = "item", name = "woodchair", amount = 1},
     },
   },
+
 {
     type = "recipe",
     name = "woodtable2x3",
@@ -65,6 +66,21 @@ data:extend({
     },
     results = {
       {type = "item", name = "woodtable2x3", amount = 1},
+    },
+  },
+{
+    type = "recipe",
+    name = "pooltable2x3",
+    energy_required = 5,
+    category = "furniture",
+    enabled = false,  -- Unlock via technology
+    ingredients = {
+      {type = "item", name = "wood", amount = 8},
+      {type = "item", name = "plastic-bar", amount = 2},
+      {type = "item", name = "pipe", amount = 2},
+    },
+    results = {
+      {type = "item", name = "pooltable2x3", amount = 1},
     },
   },
 {
@@ -164,6 +180,20 @@ data:extend({
   },
 {
     type = "recipe",
+    name = "workdesk",
+    energy_required = 8,
+    category = "furniture",
+    enabled = false,  -- Unlock via technology
+    ingredients = {
+      {type = "item", name = "wood", amount = 4},
+    },
+    results = {
+      {type = "item", name = "workdesk", amount = 1},
+    },
+  },
+
+{
+    type = "recipe",
     name = "wooddecoratedcabinet1x2",
     energy_required = 8,
     category = "furniture",
@@ -173,6 +203,38 @@ data:extend({
     },
     results = {
       {type = "item", name = "wooddecoratedcabinet1x2", amount = 1},
+    },
+  },
+{
+    type = "recipe",
+    name = "recordplayer",
+    energy_required = 8,
+    category = "furniture",
+    enabled = false,  -- Unlock via technology
+    ingredients = {
+      {type = "item", name = "wood", amount = 4},
+      {type = "item", name = "plastic-bar", amount = 2},
+      {type = "item", name = "copper-cable", amount = 4},
+      {type = "item", name = "electronic-circuit", amount = 4},
+    },
+    results = {
+      {type = "item", name = "recordplayer", amount = 1},
+    },
+  },
+{
+    type = "recipe",
+    name = "desktop3dprinter",
+    energy_required = 8,
+    category = "furniture",
+    enabled = false,  -- Unlock via technology
+    ingredients = {
+      {type = "item", name = "wood", amount = 4},
+      {type = "item", name = "plastic-bar", amount = 4},
+      {type = "item", name = "electric-engine-unit", amount = 4},
+      {type = "item", name = "electronic-circuit", amount = 4},
+    },
+    results = {
+      {type = "item", name = "desktop3dprinter", amount = 1},
     },
   },
 
@@ -368,6 +430,33 @@ data:extend({
       {type = "item", name = "fireextinguisher", amount = 1},
     },
   },
+{
+    type = "recipe",
+    name = "poolcues",
+    energy_required = 6,
+    category = "furniture",
+    enabled = false,  -- Unlock via technology
+    ingredients = {
+      {type = "item", name = "iron-stick", amount = 2},
+      {type = "item", name = "wood", amount = 2},
+    },
+    results = {
+      {type = "item", name = "poolcues", amount = 1},
+    },
+  },
 
+{
+    type = "recipe",
+    name = "officechair",
+    energy_required = 3,
+    category = "furniture",
+    enabled = false,  -- Unlock via technology
+    ingredients = {
+      {type = "item", name = "plastic-bar", amount = 4},
+    },
+    results = {
+      {type = "item", name = "officechair", amount = 1},
+    },
+  },
 
 })

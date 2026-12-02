@@ -8,7 +8,7 @@ data:extend({
     name = "bed1x2",
     icons = {
       {
-        icon = "__Furnitorio__/graphics/bed1x2/bedicon.png",
+        icon = "__Furnitorio__/graphics/bed1x2/icon.png",
         icon_size = 128,
         icon_scale = .5,
       },
@@ -247,6 +247,36 @@ data:extend({
     order = "b[woodtable1x1]",
     stack_size = 100,
   },
+{
+    type = "item",
+    name = "recordplayer",
+    icons = {
+      {
+        icon = "__Furnitorio__/graphics/recordplayer/icon.png",
+        icon_size = 128,
+        icon_scale = .5,
+      },
+    },
+    place_result = "recordplayer",
+    subgroup = "raw-resource",
+    order = "b[recordplayer]",
+    stack_size = 100,
+  },
+{
+    type = "item",
+    name = "desktop3dprinter",
+    icons = {
+      {
+        icon = "__Furnitorio__/graphics/desktop3dprinter/icon.png",
+        icon_size = 128,
+        icon_scale = .5,
+      },
+    },
+    place_result = "desktop3dprinter",
+    subgroup = "raw-resource",
+    order = "b[desktop3dprinter]",
+    stack_size = 100,
+  },
 
 {
     type = "item",
@@ -402,5 +432,65 @@ data:extend({
     order = "b[fireextinguisher]",
     stack_size = 100,
   },
+{
+    type = "item",
+    name = "workdesk",
+    icons = {
+      {
+        icon = "__Furnitorio__/graphics/workdesk/icon.png",
+        icon_size = 128,
+        icon_scale = .5,
+      },
+    },
+    place_result = "workdesk",
+    subgroup = "raw-resource",
+    order = "b[workdesk]",
+    stack_size = 100,
+  },
+{
+    type = "item",
+    name = "officechair",
+    icons = {
+      {
+        icon = "__Furnitorio__/graphics/officechair/icon.png",
+        icon_size = 128,
+        icon_scale = .5,
+      },
+    },
+    place_result = "officechair",
+    subgroup = "raw-resource",
+    order = "b[officechair]",
+    stack_size = 100,
+  },
 
+{
+    type = "item",
+    name = "pooltable2x3",
+    icons = {
+      {
+        icon = "__Furnitorio__/graphics/pooltable2x3/icon.png",
+        icon_size = 128,
+        icon_scale = .5,
+      },
+    },
+    place_result = "pooltable2x3",
+    subgroup = "raw-resource",
+    order = "b[pooltable2x3]",
+    stack_size = 100,
+  },
+{
+    type = "item",
+    name = "poolcues",
+    icons = {
+      {
+        icon = "__Furnitorio__/graphics/poolcues/icon.png",
+        icon_size = 128,
+        icon_scale = .5,
+      },
+    },
+    place_result = "poolcues",
+    subgroup = "raw-resource",
+    order = "b[poolcues]",
+    stack_size = 100,
+  },
 })

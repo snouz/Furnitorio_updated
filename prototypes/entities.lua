@@ -7,7 +7,7 @@ data:extend({
 {
   type = "assembling-machine",
   name = "bed1x2",
-  icon = "__Furnitorio__/graphics/bed1x2/bedicon.png",
+  icon = "__Furnitorio__/graphics/bed1x2/icon.png",
   icon_size = 128,
   icon_scale = .5,
   flags = {"placeable-neutral", "placeable-player", "player-creation"},
@@ -259,6 +259,166 @@ data:extend({
           height = 132,
           direction_count = 4,
           shift = {.4, -0.25},
+          draw_as_shadow = true,
+          scale = 0.5,
+        },
+      },
+    }),
+  },
+  render_layer = "object",
+},
+-- Define the workdesk entity
+{
+  type = "assembling-machine",
+  name = "workdesk",
+  icon = "__Furnitorio__/graphics/workdesk/icon.png",
+  icon_size = 128,
+  icon_scale = .5,
+  flags = {"placeable-neutral", "placeable-player", "player-creation"},
+  minable = {mining_time = 0.1, result = "workdesk"},
+  max_health = 200,
+  corpse = "small-remnants",
+  dying_explosion = "medium-explosion",
+  resistances = {{type = "fire", percent = 50}},
+  collision_box = {{-0.3, -0.8}, {0.3, 0.8}},
+  selection_box = {{-0.3, -0.8}, {0.3, 0.8}},
+  energy_source = {
+    type = "void",
+    emissions_per_minute = { pollution = 0 },
+  },
+  energy_usage = "10kW",
+  crafting_speed = 1,
+  crafting_categories = {"dummy-category"},
+  ingredient_count = 1,
+  graphics_set = {
+    animation = make_4way_animation_from_spritesheet(
+    {
+      layers = {
+        {
+          filename = "__Furnitorio__/graphics/workdesk/spritesheet.png",
+          priority = "extra-high",
+          width = 132,
+          height = 132,
+          direction_count = 4,
+          frame_count = 1,
+          shift = {0, -0.1},
+          scale = 0.5,
+        },
+     -- Shadow layer
+        {
+          filename = "__Furnitorio__/graphics/workdesk/shadowspritesheet.png",
+          priority = "high",
+          width = 132,
+          height = 132,
+          direction_count = 4,
+          shift = {.4, -0.1},
+          draw_as_shadow = true,
+          scale = 0.5,
+        },
+      },
+    }),
+  },
+  render_layer = "object",
+},
+
+-- Define the recordplayer entity
+{
+  type = "assembling-machine",
+  name = "recordplayer",
+  icon = "__Furnitorio__/graphics/recordplayer/icon.png",
+  icon_size = 128,
+  icon_scale = .5,
+  flags = {"placeable-neutral", "placeable-player", "player-creation"},
+  minable = {mining_time = 0.1, result = "recordplayer"},
+  max_health = 200,
+  corpse = "small-remnants",
+  dying_explosion = "medium-explosion",
+  resistances = {{type = "fire", percent = 50}},
+  collision_box = {{-0.3, -0.8}, {0.3, 0.8}},
+  selection_box = {{-0.3, -0.8}, {0.3, 0.8}},
+  energy_source = {
+    type = "void",
+    emissions_per_minute = { pollution = 0 },
+  },
+  energy_usage = "10kW",
+  crafting_speed = 1,
+  crafting_categories = {"dummy-category"},
+  ingredient_count = 1,
+  graphics_set = {
+    animation = make_4way_animation_from_spritesheet(
+    {
+      layers = {
+        {
+          filename = "__Furnitorio__/graphics/recordplayer/spritesheet.png",
+          priority = "extra-high",
+          width = 132,
+          height = 132,
+          direction_count = 4,
+          frame_count = 1,
+          shift = {0, -0.1},
+          scale = 0.5,
+        },
+     -- Shadow layer
+        {
+          filename = "__Furnitorio__/graphics/recordplayer/shadowspritesheet.png",
+          priority = "high",
+          width = 132,
+          height = 132,
+          direction_count = 4,
+          shift = {.4, -0.1},
+          draw_as_shadow = true,
+          scale = 0.5,
+        },
+      },
+    }),
+  },
+  render_layer = "object",
+},
+-- Define the desktop3dprinter entity
+{
+  type = "assembling-machine",
+  name = "desktop3dprinter",
+  icon = "__Furnitorio__/graphics/desktop3dprinter/icon.png",
+  icon_size = 128,
+  icon_scale = .5,
+  flags = {"placeable-neutral", "placeable-player", "player-creation"},
+  minable = {mining_time = 0.1, result = "desktop3dprinter"},
+  max_health = 200,
+  corpse = "small-remnants",
+  dying_explosion = "medium-explosion",
+  resistances = {{type = "fire", percent = 50}},
+  collision_box = {{-0.3, -0.8}, {0.3, 0.8}},
+  selection_box = {{-0.3, -0.8}, {0.3, 0.8}},
+  energy_source = {
+    type = "void",
+    emissions_per_minute = { pollution = 0 },
+  },
+  energy_usage = "10kW",
+  crafting_speed = 1,
+  crafting_categories = {"dummy-category"},
+  ingredient_count = 1,
+  graphics_set = {
+    animation = make_4way_animation_from_spritesheet(
+    {
+      layers = {
+        {
+          filename = "__Furnitorio__/graphics/desktop3dprinter/spritesheet.png",
+          priority = "extra-high",
+          width = 132,
+          height = 132,
+          direction_count = 4,
+          frame_count = 1,
+          shift = {0, -0.2},
+          scale = 0.5,
+        },
+     -- Shadow layer
+        {
+          filename = "__Furnitorio__/graphics/desktop3dprinter/shadowspritesheet.png",
+          priority = "high",
+          width = 132,
+          height = 132,
+          direction_count = 4,
+          shift = {.4, -0.15},
           draw_as_shadow = true,
           scale = 0.5,
         },
@@ -636,6 +796,76 @@ data:extend({
   },
   render_layer = "object",
 },
+-- Define the officechair entity
+{
+  type = "assembling-machine",
+  name = "officechair",
+  icon = "__Furnitorio__/graphics/officechair/icon.png",
+  icon_size = 128,
+  icon_scale = .5,
+  flags = {"placeable-neutral", "placeable-player", "player-creation"},
+  minable = {mining_time = 0.1, result = "officechair"},
+  max_health = 200,
+  corpse = "small-remnants",
+  dying_explosion = "medium-explosion",
+  resistances = {{type = "fire", percent = 50}},
+  collision_box = {{-0.1, -0.4}, {0.3, 0.4}},
+  selection_box = {{-0.1, -0.4}, {0.3, 0.4}},
+  energy_source = {
+    type = "void",
+    emissions_per_minute = { pollution = 0 },
+  },
+  energy_usage = "10kW",
+  crafting_speed = 1,
+  crafting_categories = {"dummy-category"},
+  ingredient_count = 1,
+  graphics_set = {
+    animation = make_4way_animation_from_spritesheet(
+    {
+      layers = {
+        {
+          filename = "__Furnitorio__/graphics/officechair/spritesheet.png",
+          priority = "extra-high",
+          width = 64,
+          height = 64,
+          direction_count = 4,
+          frame_count = 1,
+          scale = 0.5,
+        },
+        -- Colorable mask layer (grayscale / white sprite)
+        {
+          filename = "__Furnitorio__/graphics/officechair/spritesheet-mask.png",
+          priority = "extra-high",
+          width = 64,
+          height = 64,
+          direction_count = 4,
+          frame_count = 1,
+          scale = 0.5,
+
+          -- Tells Factorio this layer should be tinted at runtime
+          apply_runtime_tint = true,
+
+          -- Optional if you want an initial tint. 
+          -- Without this, the default is white.
+          tint = {r=.5, g=.5, b=.5, a=0.1},
+        },
+     -- Shadow layer
+        {
+          filename = "__Furnitorio__/graphics/officechair/shadowspritesheet.png",
+          priority = "high",
+          width = 64,
+          height = 64,
+          direction_count = 4,
+          shift = {.3, 0},
+          draw_as_shadow = true,
+          scale = 0.5,
+        },
+      },
+    }),
+  },
+  render_layer = "object",
+},
+
 -- Define the woodtable2x3 entity
 {
   type = "assembling-machine",
@@ -1362,6 +1592,112 @@ data:extend({
           height = 64,
           direction_count = 4,
           shift = {.3, 0},
+          draw_as_shadow = true,
+          scale = 0.5,
+        },
+      },
+    }),
+  },
+  render_layer = "object",
+},
+
+-- Define the pooltable2x3 entity
+{
+  type = "assembling-machine",
+  name = "pooltable2x3",
+  icon = "__Furnitorio__/graphics/pooltable2x3/icon.png",
+  icon_size = 128,
+  icon_scale = .5,
+  flags = {"placeable-neutral", "placeable-player", "player-creation"},
+  minable = {mining_time = 0.1, result = "pooltable2x3"},
+  max_health = 200,
+  corpse = "small-remnants",
+  dying_explosion = "medium-explosion",
+  resistances = {{type = "fire", percent = 50}},
+  collision_box = {{-0.8, -1.2}, {0.8, 1.2}},
+  selection_box = {{-0.8, -1.2}, {0.8, 1.2}},
+  energy_source = {
+    type = "void",
+    emissions_per_minute = { pollution = 0 },
+  },
+  energy_usage = "10kW",
+  crafting_speed = 1,
+  crafting_categories = {"dummy-category"},
+  ingredient_count = 1,
+  graphics_set = {
+    animation = make_4way_animation_from_spritesheet(
+    {
+      layers = {
+        {
+          filename = "__Furnitorio__/graphics/pooltable2x3/spritesheet.png",
+          priority = "extra-high",
+          width = 192,
+          height = 192,
+          direction_count = 4,
+          frame_count = 1,
+          scale = 0.5,
+        },
+     -- Shadow layer
+        {
+          filename = "__Furnitorio__/graphics/pooltable2x3/shadowspritesheet.png",
+          priority = "high",
+          width = 192,
+          height = 192,
+          direction_count = 4,
+          shift = {.3, 0},
+          draw_as_shadow = true,
+          scale = 0.5,
+        },
+      },
+    }),
+  },
+  render_layer = "object",
+},
+-- Define the poolcues entity
+{
+  type = "assembling-machine",
+  name = "poolcues",
+  icon = "__Furnitorio__/graphics/poolcues/icon.png",
+  icon_size = 128,
+  icon_scale = .5,
+  flags = {"placeable-neutral", "placeable-player", "player-creation"},
+  minable = {mining_time = 0.1, result = "poolcues"},
+  max_health = 200,
+  corpse = "small-remnants",
+  dying_explosion = "medium-explosion",
+  resistances = {{type = "fire", percent = 50}},
+  collision_box = {{-0.4, -0.3}, {0.4, 0.3}},
+  selection_box = {{-0.4, -0.3}, {0.4, 0.3}},
+  energy_source = {
+    type = "void",
+    emissions_per_minute = { pollution = 0 },
+  },
+  energy_usage = "10kW",
+  crafting_speed = 1,
+  crafting_categories = {"dummy-category"},
+  ingredient_count = 1,
+  graphics_set = {
+    animation = make_4way_animation_from_spritesheet(
+    {
+      layers = {
+        {
+          filename = "__Furnitorio__/graphics/poolcues/spritesheet.png",
+          priority = "extra-high",
+          width = 128,
+          height = 128,
+          direction_count = 4,
+          shift = {0, -.5},
+          frame_count = 1,
+          scale = 0.5,
+        },
+     -- Shadow layer
+        {
+          filename = "__Furnitorio__/graphics/poolcues/shadowspritesheet.png",
+          priority = "high",
+          width = 128,
+          height = 128,
+          direction_count = 4,
+          shift = {.7, -.4},
           draw_as_shadow = true,
           scale = 0.5,
         },
